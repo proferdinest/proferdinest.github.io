@@ -1,11 +1,11 @@
 {
   "index.html": {
-    "file": "assets/index-CV0aDay8.js",
+    "file": "assets/index-Bjh0jy8q.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
     "css": [
-      "assets/index-Bz7tCuma.css"
+      "assets/index-DXrGsG7y.css"
     ],
     "assets": [
       "assets/101-1-Cv0UuqxQ.webp",
@@ -185,6 +185,106 @@
       "assets/conf2026-425-D8sO_ntB.jpg",
       "assets/conf2026-677-2rY2grd6.jpg",
       "assets/booklet-BkJh4mlq.jpg",
+      "assets/entrance-facade-B6lBUGX6.jpg",
+      "assets/entrance-facade-thumb-ZP_KWJN6.jpg",
+      "assets/entrance-centre-CJ8px_fl.jpg",
+      "assets/entrance-centre-thumb-DcCSw5xc.jpg",
+      "assets/entrance-signs-facade-D0WQ80HL.jpg",
+      "assets/entrance-signs-facade-thumb-BytajaVn.jpg",
+      "assets/entrance-sign-portrait-BCMla804.jpg",
+      "assets/entrance-sign-portrait-thumb-BicQNMKK.jpg",
+      "assets/entrance-hall-mEZNUIg6.jpg",
+      "assets/entrance-hall-thumb-DEo7hXOB.jpg",
+      "assets/entrance-sponsor-signs-D-ttpBaK.jpg",
+      "assets/entrance-sponsor-signs-thumb-ClxYX4bm.jpg",
+      "assets/entrance-signs-2-C5xnTNR_.jpg",
+      "assets/entrance-signs-2-thumb-Cjdu5nSt.jpg",
+      "assets/arrow-sign-Dawlo8It.jpg",
+      "assets/arrow-sign-thumb-DmKS6RS8.jpg",
+      "assets/through-the-window-B25cecm3.jpg",
+      "assets/through-the-window-thumb-Boxvvw-Y.jpg",
+      "assets/signage-xwvsXOwo.jpg",
+      "assets/signage-thumb-CDxarI7a.jpg",
+      "assets/corridor-tl86F343.jpg",
+      "assets/corridor-thumb-NwwboOE9.jpg",
+      "assets/checkin-sign-Cszb8qPH.jpg",
+      "assets/checkin-sign-thumb-0jgnxZaY.jpg",
+      "assets/registration-BLTU7480.jpg",
+      "assets/registration-thumb-Dz0bOZyJ.jpg",
+      "assets/backdrop-Ddm8n5o6.jpg",
+      "assets/backdrop-thumb-Dr1anEwg.jpg",
+      "assets/attendee-backdrop-DwmafKhN.jpg",
+      "assets/attendee-backdrop-thumb-CLwjWI3Z.jpg",
+      "assets/registration-point-CIcZ1O8L.jpg",
+      "assets/registration-point-thumb-Cx17NuKh.jpg",
+      "assets/attendees-Be-6Yxbl.jpg",
+      "assets/attendees-thumb-CMHf9jX6.jpg",
+      "assets/attendees-trio-Cx4GRRQ_.jpg",
+      "assets/attendees-trio-thumb-DWrmwEtf.jpg",
+      "assets/attendee-hall-D8l1ywE5.jpg",
+      "assets/attendee-hall-thumb-QeOmT7_P.jpg",
+      "assets/chat-banner-C-wOdtO_.jpg",
+      "assets/chat-banner-thumb-B1TurWcH.jpg",
+      "assets/group-women-u17OHfRr.jpg",
+      "assets/group-women-thumb-DzQtrdYf.jpg",
+      "assets/conversation-C5whl2jG.jpg",
+      "assets/conversation-thumb-RJ9tGQiO.jpg",
+      "assets/chatting-hall-BcBDlFlL.jpg",
+      "assets/chatting-hall-thumb-Bol4XYQX.jpg",
+      "assets/portrait-pink-D96wFzFO.jpg",
+      "assets/portrait-pink-thumb-BV5MdJ31.jpg",
+      "assets/portrait-red-BYkBE1ND.jpg",
+      "assets/portrait-red-thumb-DC3KWb9d.jpg",
+      "assets/portrait-white-6sFLmRdS.jpg",
+      "assets/portrait-white-thumb-DlMyQWpd.jpg",
+      "assets/portrait-hall-CDFmLn1M.jpg",
+      "assets/portrait-hall-thumb-C58lKiN8.jpg",
+      "assets/portrait-outside-By11VeJq.jpg",
+      "assets/portrait-outside-thumb-CaOKI-C5.jpg",
+      "assets/portrait-sea-C050c87f.jpg",
+      "assets/portrait-sea-thumb-DkpI6_Ul.jpg",
+      "assets/portrait-venue-C9MbjIBv.jpg",
+      "assets/portrait-venue-thumb-BVWeWQvM.jpg",
+      "assets/portrait-hall-2-D39zlwjw.jpg",
+      "assets/portrait-hall-2-thumb-CqwEfBjl.jpg",
+      "assets/coffee-table-hK4aU6iS.jpg",
+      "assets/coffee-table-thumb-DEH86HYY.jpg",
+      "assets/drinks-stand-B8he-9Cg.jpg",
+      "assets/drinks-stand-thumb-Dy7jCds7.jpg",
+      "assets/group-three-agmDN7VQ.jpg",
+      "assets/group-three-thumb-B_oUR2lS.jpg",
+      "assets/pair-outdoor-C0WmI3u5.jpg",
+      "assets/pair-outdoor-thumb-Dt7Sd-lc.jpg",
+      "assets/couple-BfCs-XC8.jpg",
+      "assets/couple-thumb-lUtXj42W.jpg",
+      "assets/staff-RwUAPxhZ.jpg",
+      "assets/staff-thumb-DLAIRSge.jpg",
+      "assets/demo-stand-jym8UAZz.jpg",
+      "assets/demo-stand-thumb-CSLaNrHV.jpg",
+      "assets/keratometer-b3PtIOEf.jpg",
+      "assets/keratometer-thumb-CcAYJa6E.jpg",
+      "assets/keratometer-close-oIo5WSj9.jpg",
+      "assets/keratometer-close-thumb-V2yELpzV.jpg",
+      "assets/refraction-BzrP1Wad.jpg",
+      "assets/refraction-thumb-D_Fe9drd.jpg",
+      "assets/trial-frame-BJdD0ScZ.jpg",
+      "assets/trial-frame-thumb-DxxRz33U.jpg",
+      "assets/filming-CYNQQaJu.jpg",
+      "assets/filming-thumb-BPJ2XUVF.jpg",
+      "assets/demo-optical-5qFkxyAb.jpg",
+      "assets/demo-optical-thumb-DuQz9gE4.jpg",
+      "assets/demo-talk-Bh59Mmcm.jpg",
+      "assets/demo-talk-thumb-0Mgz8y4T.jpg",
+      "assets/audience-side-CUpD7ZfX.jpg",
+      "assets/audience-side-thumb-BtOKwoX2.jpg",
+      "assets/audience-rows-BC1UQFG2.jpg",
+      "assets/audience-rows-thumb-CAosa5ks.jpg",
+      "assets/breakfast-mwyr25ii.jpg",
+      "assets/breakfast-thumb-BmLJlf-M.jpg",
+      "assets/lunch-dishes-Dnc9hsgd.jpg",
+      "assets/lunch-dishes-thumb-OZMazg4f.jpg",
+      "assets/pastries-BNBOSJns.jpg",
+      "assets/pastries-thumb-k12dpBxw.jpg",
       "assets/2011-attendees-BKgsr2a_.jpg",
       "assets/2013-plenary-KMXTpOpY.jpg",
       "assets/2013-poster-room-DdWWQ2Fd.jpg",
@@ -1066,6 +1166,406 @@
   "src/photos/conf2026/conf2026-677.jpg": {
     "file": "assets/conf2026-677-2rY2grd6.jpg",
     "src": "src/photos/conf2026/conf2026-677.jpg"
+  },
+  "src/photos/conf2026/gallery/arrow-sign-thumb.jpg": {
+    "file": "assets/arrow-sign-thumb-DmKS6RS8.jpg",
+    "src": "src/photos/conf2026/gallery/arrow-sign-thumb.jpg"
+  },
+  "src/photos/conf2026/gallery/arrow-sign.jpg": {
+    "file": "assets/arrow-sign-Dawlo8It.jpg",
+    "src": "src/photos/conf2026/gallery/arrow-sign.jpg"
+  },
+  "src/photos/conf2026/gallery/attendee-backdrop-thumb.jpg": {
+    "file": "assets/attendee-backdrop-thumb-CLwjWI3Z.jpg",
+    "src": "src/photos/conf2026/gallery/attendee-backdrop-thumb.jpg"
+  },
+  "src/photos/conf2026/gallery/attendee-backdrop.jpg": {
+    "file": "assets/attendee-backdrop-DwmafKhN.jpg",
+    "src": "src/photos/conf2026/gallery/attendee-backdrop.jpg"
+  },
+  "src/photos/conf2026/gallery/attendee-hall-thumb.jpg": {
+    "file": "assets/attendee-hall-thumb-QeOmT7_P.jpg",
+    "src": "src/photos/conf2026/gallery/attendee-hall-thumb.jpg"
+  },
+  "src/photos/conf2026/gallery/attendee-hall.jpg": {
+    "file": "assets/attendee-hall-D8l1ywE5.jpg",
+    "src": "src/photos/conf2026/gallery/attendee-hall.jpg"
+  },
+  "src/photos/conf2026/gallery/attendees-thumb.jpg": {
+    "file": "assets/attendees-thumb-CMHf9jX6.jpg",
+    "src": "src/photos/conf2026/gallery/attendees-thumb.jpg"
+  },
+  "src/photos/conf2026/gallery/attendees-trio-thumb.jpg": {
+    "file": "assets/attendees-trio-thumb-DWrmwEtf.jpg",
+    "src": "src/photos/conf2026/gallery/attendees-trio-thumb.jpg"
+  },
+  "src/photos/conf2026/gallery/attendees-trio.jpg": {
+    "file": "assets/attendees-trio-Cx4GRRQ_.jpg",
+    "src": "src/photos/conf2026/gallery/attendees-trio.jpg"
+  },
+  "src/photos/conf2026/gallery/attendees.jpg": {
+    "file": "assets/attendees-Be-6Yxbl.jpg",
+    "src": "src/photos/conf2026/gallery/attendees.jpg"
+  },
+  "src/photos/conf2026/gallery/audience-rows-thumb.jpg": {
+    "file": "assets/audience-rows-thumb-CAosa5ks.jpg",
+    "src": "src/photos/conf2026/gallery/audience-rows-thumb.jpg"
+  },
+  "src/photos/conf2026/gallery/audience-rows.jpg": {
+    "file": "assets/audience-rows-BC1UQFG2.jpg",
+    "src": "src/photos/conf2026/gallery/audience-rows.jpg"
+  },
+  "src/photos/conf2026/gallery/audience-side-thumb.jpg": {
+    "file": "assets/audience-side-thumb-BtOKwoX2.jpg",
+    "src": "src/photos/conf2026/gallery/audience-side-thumb.jpg"
+  },
+  "src/photos/conf2026/gallery/audience-side.jpg": {
+    "file": "assets/audience-side-CUpD7ZfX.jpg",
+    "src": "src/photos/conf2026/gallery/audience-side.jpg"
+  },
+  "src/photos/conf2026/gallery/backdrop-thumb.jpg": {
+    "file": "assets/backdrop-thumb-Dr1anEwg.jpg",
+    "src": "src/photos/conf2026/gallery/backdrop-thumb.jpg"
+  },
+  "src/photos/conf2026/gallery/backdrop.jpg": {
+    "file": "assets/backdrop-Ddm8n5o6.jpg",
+    "src": "src/photos/conf2026/gallery/backdrop.jpg"
+  },
+  "src/photos/conf2026/gallery/breakfast-thumb.jpg": {
+    "file": "assets/breakfast-thumb-BmLJlf-M.jpg",
+    "src": "src/photos/conf2026/gallery/breakfast-thumb.jpg"
+  },
+  "src/photos/conf2026/gallery/breakfast.jpg": {
+    "file": "assets/breakfast-mwyr25ii.jpg",
+    "src": "src/photos/conf2026/gallery/breakfast.jpg"
+  },
+  "src/photos/conf2026/gallery/chat-banner-thumb.jpg": {
+    "file": "assets/chat-banner-thumb-B1TurWcH.jpg",
+    "src": "src/photos/conf2026/gallery/chat-banner-thumb.jpg"
+  },
+  "src/photos/conf2026/gallery/chat-banner.jpg": {
+    "file": "assets/chat-banner-C-wOdtO_.jpg",
+    "src": "src/photos/conf2026/gallery/chat-banner.jpg"
+  },
+  "src/photos/conf2026/gallery/chatting-hall-thumb.jpg": {
+    "file": "assets/chatting-hall-thumb-Bol4XYQX.jpg",
+    "src": "src/photos/conf2026/gallery/chatting-hall-thumb.jpg"
+  },
+  "src/photos/conf2026/gallery/chatting-hall.jpg": {
+    "file": "assets/chatting-hall-BcBDlFlL.jpg",
+    "src": "src/photos/conf2026/gallery/chatting-hall.jpg"
+  },
+  "src/photos/conf2026/gallery/checkin-sign-thumb.jpg": {
+    "file": "assets/checkin-sign-thumb-0jgnxZaY.jpg",
+    "src": "src/photos/conf2026/gallery/checkin-sign-thumb.jpg"
+  },
+  "src/photos/conf2026/gallery/checkin-sign.jpg": {
+    "file": "assets/checkin-sign-Cszb8qPH.jpg",
+    "src": "src/photos/conf2026/gallery/checkin-sign.jpg"
+  },
+  "src/photos/conf2026/gallery/coffee-table-thumb.jpg": {
+    "file": "assets/coffee-table-thumb-DEH86HYY.jpg",
+    "src": "src/photos/conf2026/gallery/coffee-table-thumb.jpg"
+  },
+  "src/photos/conf2026/gallery/coffee-table.jpg": {
+    "file": "assets/coffee-table-hK4aU6iS.jpg",
+    "src": "src/photos/conf2026/gallery/coffee-table.jpg"
+  },
+  "src/photos/conf2026/gallery/conversation-thumb.jpg": {
+    "file": "assets/conversation-thumb-RJ9tGQiO.jpg",
+    "src": "src/photos/conf2026/gallery/conversation-thumb.jpg"
+  },
+  "src/photos/conf2026/gallery/conversation.jpg": {
+    "file": "assets/conversation-C5whl2jG.jpg",
+    "src": "src/photos/conf2026/gallery/conversation.jpg"
+  },
+  "src/photos/conf2026/gallery/corridor-thumb.jpg": {
+    "file": "assets/corridor-thumb-NwwboOE9.jpg",
+    "src": "src/photos/conf2026/gallery/corridor-thumb.jpg"
+  },
+  "src/photos/conf2026/gallery/corridor.jpg": {
+    "file": "assets/corridor-tl86F343.jpg",
+    "src": "src/photos/conf2026/gallery/corridor.jpg"
+  },
+  "src/photos/conf2026/gallery/couple-thumb.jpg": {
+    "file": "assets/couple-thumb-lUtXj42W.jpg",
+    "src": "src/photos/conf2026/gallery/couple-thumb.jpg"
+  },
+  "src/photos/conf2026/gallery/couple.jpg": {
+    "file": "assets/couple-BfCs-XC8.jpg",
+    "src": "src/photos/conf2026/gallery/couple.jpg"
+  },
+  "src/photos/conf2026/gallery/demo-optical-thumb.jpg": {
+    "file": "assets/demo-optical-thumb-DuQz9gE4.jpg",
+    "src": "src/photos/conf2026/gallery/demo-optical-thumb.jpg"
+  },
+  "src/photos/conf2026/gallery/demo-optical.jpg": {
+    "file": "assets/demo-optical-5qFkxyAb.jpg",
+    "src": "src/photos/conf2026/gallery/demo-optical.jpg"
+  },
+  "src/photos/conf2026/gallery/demo-stand-thumb.jpg": {
+    "file": "assets/demo-stand-thumb-CSLaNrHV.jpg",
+    "src": "src/photos/conf2026/gallery/demo-stand-thumb.jpg"
+  },
+  "src/photos/conf2026/gallery/demo-stand.jpg": {
+    "file": "assets/demo-stand-jym8UAZz.jpg",
+    "src": "src/photos/conf2026/gallery/demo-stand.jpg"
+  },
+  "src/photos/conf2026/gallery/demo-talk-thumb.jpg": {
+    "file": "assets/demo-talk-thumb-0Mgz8y4T.jpg",
+    "src": "src/photos/conf2026/gallery/demo-talk-thumb.jpg"
+  },
+  "src/photos/conf2026/gallery/demo-talk.jpg": {
+    "file": "assets/demo-talk-Bh59Mmcm.jpg",
+    "src": "src/photos/conf2026/gallery/demo-talk.jpg"
+  },
+  "src/photos/conf2026/gallery/drinks-stand-thumb.jpg": {
+    "file": "assets/drinks-stand-thumb-Dy7jCds7.jpg",
+    "src": "src/photos/conf2026/gallery/drinks-stand-thumb.jpg"
+  },
+  "src/photos/conf2026/gallery/drinks-stand.jpg": {
+    "file": "assets/drinks-stand-B8he-9Cg.jpg",
+    "src": "src/photos/conf2026/gallery/drinks-stand.jpg"
+  },
+  "src/photos/conf2026/gallery/entrance-centre-thumb.jpg": {
+    "file": "assets/entrance-centre-thumb-DcCSw5xc.jpg",
+    "src": "src/photos/conf2026/gallery/entrance-centre-thumb.jpg"
+  },
+  "src/photos/conf2026/gallery/entrance-centre.jpg": {
+    "file": "assets/entrance-centre-CJ8px_fl.jpg",
+    "src": "src/photos/conf2026/gallery/entrance-centre.jpg"
+  },
+  "src/photos/conf2026/gallery/entrance-facade-thumb.jpg": {
+    "file": "assets/entrance-facade-thumb-ZP_KWJN6.jpg",
+    "src": "src/photos/conf2026/gallery/entrance-facade-thumb.jpg"
+  },
+  "src/photos/conf2026/gallery/entrance-facade.jpg": {
+    "file": "assets/entrance-facade-B6lBUGX6.jpg",
+    "src": "src/photos/conf2026/gallery/entrance-facade.jpg"
+  },
+  "src/photos/conf2026/gallery/entrance-hall-thumb.jpg": {
+    "file": "assets/entrance-hall-thumb-DEo7hXOB.jpg",
+    "src": "src/photos/conf2026/gallery/entrance-hall-thumb.jpg"
+  },
+  "src/photos/conf2026/gallery/entrance-hall.jpg": {
+    "file": "assets/entrance-hall-mEZNUIg6.jpg",
+    "src": "src/photos/conf2026/gallery/entrance-hall.jpg"
+  },
+  "src/photos/conf2026/gallery/entrance-sign-portrait-thumb.jpg": {
+    "file": "assets/entrance-sign-portrait-thumb-BicQNMKK.jpg",
+    "src": "src/photos/conf2026/gallery/entrance-sign-portrait-thumb.jpg"
+  },
+  "src/photos/conf2026/gallery/entrance-sign-portrait.jpg": {
+    "file": "assets/entrance-sign-portrait-BCMla804.jpg",
+    "src": "src/photos/conf2026/gallery/entrance-sign-portrait.jpg"
+  },
+  "src/photos/conf2026/gallery/entrance-signs-2-thumb.jpg": {
+    "file": "assets/entrance-signs-2-thumb-Cjdu5nSt.jpg",
+    "src": "src/photos/conf2026/gallery/entrance-signs-2-thumb.jpg"
+  },
+  "src/photos/conf2026/gallery/entrance-signs-2.jpg": {
+    "file": "assets/entrance-signs-2-C5xnTNR_.jpg",
+    "src": "src/photos/conf2026/gallery/entrance-signs-2.jpg"
+  },
+  "src/photos/conf2026/gallery/entrance-signs-facade-thumb.jpg": {
+    "file": "assets/entrance-signs-facade-thumb-BytajaVn.jpg",
+    "src": "src/photos/conf2026/gallery/entrance-signs-facade-thumb.jpg"
+  },
+  "src/photos/conf2026/gallery/entrance-signs-facade.jpg": {
+    "file": "assets/entrance-signs-facade-D0WQ80HL.jpg",
+    "src": "src/photos/conf2026/gallery/entrance-signs-facade.jpg"
+  },
+  "src/photos/conf2026/gallery/entrance-sponsor-signs-thumb.jpg": {
+    "file": "assets/entrance-sponsor-signs-thumb-ClxYX4bm.jpg",
+    "src": "src/photos/conf2026/gallery/entrance-sponsor-signs-thumb.jpg"
+  },
+  "src/photos/conf2026/gallery/entrance-sponsor-signs.jpg": {
+    "file": "assets/entrance-sponsor-signs-D-ttpBaK.jpg",
+    "src": "src/photos/conf2026/gallery/entrance-sponsor-signs.jpg"
+  },
+  "src/photos/conf2026/gallery/filming-thumb.jpg": {
+    "file": "assets/filming-thumb-BPJ2XUVF.jpg",
+    "src": "src/photos/conf2026/gallery/filming-thumb.jpg"
+  },
+  "src/photos/conf2026/gallery/filming.jpg": {
+    "file": "assets/filming-CYNQQaJu.jpg",
+    "src": "src/photos/conf2026/gallery/filming.jpg"
+  },
+  "src/photos/conf2026/gallery/group-three-thumb.jpg": {
+    "file": "assets/group-three-thumb-B_oUR2lS.jpg",
+    "src": "src/photos/conf2026/gallery/group-three-thumb.jpg"
+  },
+  "src/photos/conf2026/gallery/group-three.jpg": {
+    "file": "assets/group-three-agmDN7VQ.jpg",
+    "src": "src/photos/conf2026/gallery/group-three.jpg"
+  },
+  "src/photos/conf2026/gallery/group-women-thumb.jpg": {
+    "file": "assets/group-women-thumb-DzQtrdYf.jpg",
+    "src": "src/photos/conf2026/gallery/group-women-thumb.jpg"
+  },
+  "src/photos/conf2026/gallery/group-women.jpg": {
+    "file": "assets/group-women-u17OHfRr.jpg",
+    "src": "src/photos/conf2026/gallery/group-women.jpg"
+  },
+  "src/photos/conf2026/gallery/keratometer-close-thumb.jpg": {
+    "file": "assets/keratometer-close-thumb-V2yELpzV.jpg",
+    "src": "src/photos/conf2026/gallery/keratometer-close-thumb.jpg"
+  },
+  "src/photos/conf2026/gallery/keratometer-close.jpg": {
+    "file": "assets/keratometer-close-oIo5WSj9.jpg",
+    "src": "src/photos/conf2026/gallery/keratometer-close.jpg"
+  },
+  "src/photos/conf2026/gallery/keratometer-thumb.jpg": {
+    "file": "assets/keratometer-thumb-CcAYJa6E.jpg",
+    "src": "src/photos/conf2026/gallery/keratometer-thumb.jpg"
+  },
+  "src/photos/conf2026/gallery/keratometer.jpg": {
+    "file": "assets/keratometer-b3PtIOEf.jpg",
+    "src": "src/photos/conf2026/gallery/keratometer.jpg"
+  },
+  "src/photos/conf2026/gallery/lunch-dishes-thumb.jpg": {
+    "file": "assets/lunch-dishes-thumb-OZMazg4f.jpg",
+    "src": "src/photos/conf2026/gallery/lunch-dishes-thumb.jpg"
+  },
+  "src/photos/conf2026/gallery/lunch-dishes.jpg": {
+    "file": "assets/lunch-dishes-Dnc9hsgd.jpg",
+    "src": "src/photos/conf2026/gallery/lunch-dishes.jpg"
+  },
+  "src/photos/conf2026/gallery/pair-outdoor-thumb.jpg": {
+    "file": "assets/pair-outdoor-thumb-Dt7Sd-lc.jpg",
+    "src": "src/photos/conf2026/gallery/pair-outdoor-thumb.jpg"
+  },
+  "src/photos/conf2026/gallery/pair-outdoor.jpg": {
+    "file": "assets/pair-outdoor-C0WmI3u5.jpg",
+    "src": "src/photos/conf2026/gallery/pair-outdoor.jpg"
+  },
+  "src/photos/conf2026/gallery/pastries-thumb.jpg": {
+    "file": "assets/pastries-thumb-k12dpBxw.jpg",
+    "src": "src/photos/conf2026/gallery/pastries-thumb.jpg"
+  },
+  "src/photos/conf2026/gallery/pastries.jpg": {
+    "file": "assets/pastries-BNBOSJns.jpg",
+    "src": "src/photos/conf2026/gallery/pastries.jpg"
+  },
+  "src/photos/conf2026/gallery/portrait-hall-2-thumb.jpg": {
+    "file": "assets/portrait-hall-2-thumb-CqwEfBjl.jpg",
+    "src": "src/photos/conf2026/gallery/portrait-hall-2-thumb.jpg"
+  },
+  "src/photos/conf2026/gallery/portrait-hall-2.jpg": {
+    "file": "assets/portrait-hall-2-D39zlwjw.jpg",
+    "src": "src/photos/conf2026/gallery/portrait-hall-2.jpg"
+  },
+  "src/photos/conf2026/gallery/portrait-hall-thumb.jpg": {
+    "file": "assets/portrait-hall-thumb-C58lKiN8.jpg",
+    "src": "src/photos/conf2026/gallery/portrait-hall-thumb.jpg"
+  },
+  "src/photos/conf2026/gallery/portrait-hall.jpg": {
+    "file": "assets/portrait-hall-CDFmLn1M.jpg",
+    "src": "src/photos/conf2026/gallery/portrait-hall.jpg"
+  },
+  "src/photos/conf2026/gallery/portrait-outside-thumb.jpg": {
+    "file": "assets/portrait-outside-thumb-CaOKI-C5.jpg",
+    "src": "src/photos/conf2026/gallery/portrait-outside-thumb.jpg"
+  },
+  "src/photos/conf2026/gallery/portrait-outside.jpg": {
+    "file": "assets/portrait-outside-By11VeJq.jpg",
+    "src": "src/photos/conf2026/gallery/portrait-outside.jpg"
+  },
+  "src/photos/conf2026/gallery/portrait-pink-thumb.jpg": {
+    "file": "assets/portrait-pink-thumb-BV5MdJ31.jpg",
+    "src": "src/photos/conf2026/gallery/portrait-pink-thumb.jpg"
+  },
+  "src/photos/conf2026/gallery/portrait-pink.jpg": {
+    "file": "assets/portrait-pink-D96wFzFO.jpg",
+    "src": "src/photos/conf2026/gallery/portrait-pink.jpg"
+  },
+  "src/photos/conf2026/gallery/portrait-red-thumb.jpg": {
+    "file": "assets/portrait-red-thumb-DC3KWb9d.jpg",
+    "src": "src/photos/conf2026/gallery/portrait-red-thumb.jpg"
+  },
+  "src/photos/conf2026/gallery/portrait-red.jpg": {
+    "file": "assets/portrait-red-BYkBE1ND.jpg",
+    "src": "src/photos/conf2026/gallery/portrait-red.jpg"
+  },
+  "src/photos/conf2026/gallery/portrait-sea-thumb.jpg": {
+    "file": "assets/portrait-sea-thumb-DkpI6_Ul.jpg",
+    "src": "src/photos/conf2026/gallery/portrait-sea-thumb.jpg"
+  },
+  "src/photos/conf2026/gallery/portrait-sea.jpg": {
+    "file": "assets/portrait-sea-C050c87f.jpg",
+    "src": "src/photos/conf2026/gallery/portrait-sea.jpg"
+  },
+  "src/photos/conf2026/gallery/portrait-venue-thumb.jpg": {
+    "file": "assets/portrait-venue-thumb-BVWeWQvM.jpg",
+    "src": "src/photos/conf2026/gallery/portrait-venue-thumb.jpg"
+  },
+  "src/photos/conf2026/gallery/portrait-venue.jpg": {
+    "file": "assets/portrait-venue-C9MbjIBv.jpg",
+    "src": "src/photos/conf2026/gallery/portrait-venue.jpg"
+  },
+  "src/photos/conf2026/gallery/portrait-white-thumb.jpg": {
+    "file": "assets/portrait-white-thumb-DlMyQWpd.jpg",
+    "src": "src/photos/conf2026/gallery/portrait-white-thumb.jpg"
+  },
+  "src/photos/conf2026/gallery/portrait-white.jpg": {
+    "file": "assets/portrait-white-6sFLmRdS.jpg",
+    "src": "src/photos/conf2026/gallery/portrait-white.jpg"
+  },
+  "src/photos/conf2026/gallery/refraction-thumb.jpg": {
+    "file": "assets/refraction-thumb-D_Fe9drd.jpg",
+    "src": "src/photos/conf2026/gallery/refraction-thumb.jpg"
+  },
+  "src/photos/conf2026/gallery/refraction.jpg": {
+    "file": "assets/refraction-BzrP1Wad.jpg",
+    "src": "src/photos/conf2026/gallery/refraction.jpg"
+  },
+  "src/photos/conf2026/gallery/registration-point-thumb.jpg": {
+    "file": "assets/registration-point-thumb-Cx17NuKh.jpg",
+    "src": "src/photos/conf2026/gallery/registration-point-thumb.jpg"
+  },
+  "src/photos/conf2026/gallery/registration-point.jpg": {
+    "file": "assets/registration-point-CIcZ1O8L.jpg",
+    "src": "src/photos/conf2026/gallery/registration-point.jpg"
+  },
+  "src/photos/conf2026/gallery/registration-thumb.jpg": {
+    "file": "assets/registration-thumb-Dz0bOZyJ.jpg",
+    "src": "src/photos/conf2026/gallery/registration-thumb.jpg"
+  },
+  "src/photos/conf2026/gallery/registration.jpg": {
+    "file": "assets/registration-BLTU7480.jpg",
+    "src": "src/photos/conf2026/gallery/registration.jpg"
+  },
+  "src/photos/conf2026/gallery/signage-thumb.jpg": {
+    "file": "assets/signage-thumb-CDxarI7a.jpg",
+    "src": "src/photos/conf2026/gallery/signage-thumb.jpg"
+  },
+  "src/photos/conf2026/gallery/signage.jpg": {
+    "file": "assets/signage-xwvsXOwo.jpg",
+    "src": "src/photos/conf2026/gallery/signage.jpg"
+  },
+  "src/photos/conf2026/gallery/staff-thumb.jpg": {
+    "file": "assets/staff-thumb-DLAIRSge.jpg",
+    "src": "src/photos/conf2026/gallery/staff-thumb.jpg"
+  },
+  "src/photos/conf2026/gallery/staff.jpg": {
+    "file": "assets/staff-RwUAPxhZ.jpg",
+    "src": "src/photos/conf2026/gallery/staff.jpg"
+  },
+  "src/photos/conf2026/gallery/through-the-window-thumb.jpg": {
+    "file": "assets/through-the-window-thumb-Boxvvw-Y.jpg",
+    "src": "src/photos/conf2026/gallery/through-the-window-thumb.jpg"
+  },
+  "src/photos/conf2026/gallery/through-the-window.jpg": {
+    "file": "assets/through-the-window-B25cecm3.jpg",
+    "src": "src/photos/conf2026/gallery/through-the-window.jpg"
+  },
+  "src/photos/conf2026/gallery/trial-frame-thumb.jpg": {
+    "file": "assets/trial-frame-thumb-DxxRz33U.jpg",
+    "src": "src/photos/conf2026/gallery/trial-frame-thumb.jpg"
+  },
+  "src/photos/conf2026/gallery/trial-frame.jpg": {
+    "file": "assets/trial-frame-BJdD0ScZ.jpg",
+    "src": "src/photos/conf2026/gallery/trial-frame.jpg"
   },
   "src/photos/conf2026/poster-2026.jpg": {
     "file": "assets/poster-2026-DnXa9uL-.jpg",
