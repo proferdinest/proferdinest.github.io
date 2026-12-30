@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://proferdinest.github.io/sitemap.xml

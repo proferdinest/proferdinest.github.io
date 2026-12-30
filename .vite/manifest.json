@@ -1,0 +1,1051 @@
+{
+  "index.html": {
+    "file": "assets/index-Zidh8gPu.js",
+    "name": "index",
+    "src": "index.html",
+    "isEntry": true,
+    "css": [
+      "assets/index-Dkk9j0Xw.css"
+    ],
+    "assets": [
+      "assets/101-1-Cv0UuqxQ.webp",
+      "assets/116-1-BUcUTUkw.webp",
+      "assets/117-1-D3_UOGv9.webp",
+      "assets/118-1-BT8Wcdrf.webp",
+      "assets/11-2-DtONPolV.webp",
+      "assets/12-1-Cw4zDqx2.webp",
+      "assets/13-1-BmJ5FNX3.webp",
+      "assets/19-1-BE39Ncwe.webp",
+      "assets/20-1-Cp1qex91.webp",
+      "assets/24-1-BzcXibYr.webp",
+      "assets/25-1-DCC0Eg8e.webp",
+      "assets/25-2-CmD7jhgz.webp",
+      "assets/26-1-C1xZ4hN2.webp",
+      "assets/26-2-DMVq8ySB.webp",
+      "assets/27-1-BL0AwhX8.webp",
+      "assets/41-1-Cq4o2xeh.webp",
+      "assets/46-1-Fr3vfhc2.webp",
+      "assets/46-2-DnC1-Uhw.webp",
+      "assets/48-2-BGS_iV-k.webp",
+      "assets/49-2-CNtXDymH.webp",
+      "assets/55-1-jmosJTiy.webp",
+      "assets/56-1-DxtB3yO1.webp",
+      "assets/57-1-C1r10zAD.webp",
+      "assets/96-1-DGtzIrxN.webp",
+      "assets/99-1-YmWsLG-J.webp",
+      "assets/98-pubmed-record-DuUXqins.jpg",
+      "assets/99-2-Dla3BaJ_.webp",
+      "assets/eye-2025-DrSBunW-.jpg",
+      "assets/eye-2016-heading-BlK4SMUw.jpg",
+      "assets/eye-2017-heading-CMWL5-9M.jpg",
+      "assets/eye-2018-heading-Dn5uz-4W.jpg",
+      "assets/eye-2019-jan-heading-BwzVse6U.jpg",
+      "assets/eye-2019-june-heading-BBCoY3sg.jpg",
+      "assets/eye-2020-heading-B4Ul8tI3.jpg",
+      "assets/eye-2025-heading-BfxFisiJ.jpg",
+      "assets/eye-2016-BYuzYPWw.jpg",
+      "assets/eye-2017-ByeP3t7p.jpg",
+      "assets/eye-2018-alt-4sVmdIpt.jpg",
+      "assets/eye-2018-mciRJjni.jpg",
+      "assets/eye-2019-jan-B4DFMCLL.jpg",
+      "assets/eye-2019-june-alt-C-USRRUU.jpg",
+      "assets/eye-2019-june-YbtBI0yD.jpg",
+      "assets/eye-2020-De9Uky4w.jpg",
+      "assets/kc-2017-CArJEov8.jpg",
+      "assets/kc-2018-DzcI6VoU.jpg",
+      "assets/kc-2019-CaGGGAwt.jpg",
+      "assets/nir-editor-portrait-ChLuY-u_.jpg",
+      "assets/optik-2017-Df5qxBMC.jpg",
+      "assets/selected-2014-Ce6z0CHe.jpg",
+      "assets/international-ophthalmology-C0NRDEfR.webp",
+      "assets/ajo-case-reports-BpNdNQ1x.webp",
+      "assets/eye-lol9CCVO.webp",
+      "assets/iovs-DcefSHsi.webp",
+      "assets/cls-CJKInI5w.webp",
+      "assets/clae-DkMGxGev.webp",
+      "assets/cop-Bf1iceXh.webp",
+      "assets/jcm-Ddzm48R7.webp",
+      "assets/vision-Cv9QqS3b.webp",
+      "assets/neurolint-YB30nQ0l.webp",
+      "assets/coaci-Lmvq-wUp.webp",
+      "assets/opto-m92Bq3g-.webp",
+      "assets/ceopt-zk1_RqCw.webp",
+      "assets/ejo-CPXJINSo.webp",
+      "assets/jmcr-EGtjuZot.webp",
+      "assets/ophth-bmc-Cc1-FkH1.webp",
+      "assets/jo-NpFsr-qb.webp",
+      "assets/ovs-DSL41hwv.webp",
+      "assets/ajo-CaqAhaa9.webp",
+      "assets/graefe-B_uuElg7.webp",
+      "assets/ijo-CI8w8dCj.webp",
+      "assets/kjo-gjlzJqdX.webp",
+      "assets/turkj-BqxlStMW.webp",
+      "assets/bjo-CXHTRPmC.webp",
+      "assets/ceoph-iN9Kzkcb.webp",
+      "assets/cer-nxOuVjhF.webp",
+      "assets/ecl-DUuopHiz.webp",
+      "assets/global-DLRGjKiK.webp",
+      "assets/ijk-BPF9EBAn.webp",
+      "assets/jpos-IIKHLLwj.webp",
+      "assets/medicine-DUlgTDeZ.webp",
+      "assets/mil-B3O6_Etq.webp",
+      "assets/strab-B_9ZKA9O.webp",
+      "assets/jtos-BTWTNrqN.webp",
+      "assets/ijrv-CkZkHLdy.webp",
+      "assets/harefuah-DxTfq0VA.webp",
+      "assets/international-ophthalmology-Bd3BKYp2.webp",
+      "assets/ajo-case-reports-D9M8ROFm.webp",
+      "assets/eye-BwMdNDpT.webp",
+      "assets/iovs-uFRezy31.webp",
+      "assets/opr-Cq6KM9Hy.webp",
+      "assets/opth-DBTyBkZ8.webp",
+      "assets/eji-CtPkHaJ0.webp",
+      "assets/prs-DihXUN41.webp",
+      "assets/jaapos-yEiHdHdx.webp",
+      "assets/tjo-C0_hYa5z.webp",
+      "assets/joii-CVdd1_n6.webp",
+      "assets/abo-Cmx3VnUQ.webp",
+      "assets/jinfl-CWd4lfFS.webp",
+      "assets/pinguecula-2015-stock-BETOzNTS.jpg",
+      "assets/pterygium-2015-stock-4kIwdtgm.jpg",
+      "assets/indications-1-8EGzXLXm.jpg",
+      "assets/stock-2538-DnSsj6Zz.jpg",
+      "assets/topography-1-DyAemfLS.jpg",
+      "assets/topography-2-XFWLpyy7.jpg",
+      "assets/topography-3-5UbKlji2.jpg",
+      "assets/scleral-lens-2870-YpxaHj10.jpg",
+      "assets/scleral-lens-2872-kzZPaig3.jpg",
+      "assets/therapeutic-1-DcfINKTI.jpg",
+      "assets/therapeutic-2-IPWLGqm3.jpg",
+      "assets/bcla-exhibit-B7NTVHs6.jpg",
+      "assets/bcla-sign-l1oxRdsE.jpg",
+      "assets/lens-case-BIb76j50.jpg",
+      "assets/paired-camera-instruments-D4SkSEeh.jpg",
+      "assets/optical-exam-instrument-C1uOvtqx.jpg",
+      "assets/exam-instrument-support-Cb7i6ngw.jpg",
+      "assets/slit-lamp-DWfJKh6p.jpg",
+      "assets/lens-solution-bottle-i2qzo1Pd.jpg",
+      "assets/phoropter-CKOxvQhH.jpg",
+      "assets/trial-lens-set-CsKJ3igV.jpg",
+      "assets/2016-photo-booth-BK-fGiIz.jpg",
+      "assets/2016-coffee-break-Qu6XapyU.jpg",
+      "assets/2018-exhibition-lunch-CkgwCvti.jpg",
+      "assets/2018-registration-BeDFko6K.jpg",
+      "assets/2019-avenue-entrance-Cy2_JYo5.jpg",
+      "assets/2019-equipment-stand-ydLyZShS.jpg",
+      "assets/2022-poster-session-DRggxb5i.jpg",
+      "assets/2024-lecture-hall-1gVrtnk5.jpg",
+      "assets/2025-banquet-hall-DXdkF5YY.jpg",
+      "assets/2011-conference-D0eHG3yT.jpg",
+      "assets/2013-program-_Omu5raT.png",
+      "assets/2012-plenary-C7mviaWh.jpg",
+      "assets/2012-program-CIYT0WEb.jpg",
+      "assets/2007-workshop-diagram-D4NxKIV-.jpg",
+      "assets/2007-tearscope-CczsVnot.jpg",
+      "assets/2016-registration-notice-l3kAEpbc.jpg",
+      "assets/picture-1-Bns3m3iW.jpg",
+      "assets/picture-2-D8n0xzX6.jpg",
+      "assets/picture-3-ByS7TkcW.jpg",
+      "assets/picture-4-BDyuvGa0.jpg",
+      "assets/picture-5-ASl6AZBZ.jpg",
+      "assets/picture-6-CYHfkJvB.jpg",
+      "assets/picture-7-C5YluhKd.jpg",
+      "assets/2011-attendees-BKgsr2a_.jpg",
+      "assets/2013-plenary-KMXTpOpY.jpg",
+      "assets/2013-poster-room-DdWWQ2Fd.jpg",
+      "assets/archive-shared-audience-BweYV-aY.jpg",
+      "assets/2012-reception-D2m8QB5K.jpg",
+      "assets/2007-workshop-board-Bz5LY45Z.jpg",
+      "assets/2007-workshop-instrument-D7G03_JN.jpg",
+      "assets/2007-workshop-materials-BNvOe8sA.jpg",
+      "assets/2007-workshop-test-strips-DgKmKiSe.jpg",
+      "assets/2007-workshop-colour-discs-BOJnp_iz.jpg",
+      "assets/2007-workshop-test-kit-DM91l6Bq.jpg",
+      "assets/nir-portrait-DlDDxsYg.jpg"
+    ]
+  },
+  "src/photos/archive-articles/indications-1.jpg": {
+    "file": "assets/indications-1-8EGzXLXm.jpg",
+    "src": "src/photos/archive-articles/indications-1.jpg"
+  },
+  "src/photos/archive-articles/pinguecula-2015-stock.jpg": {
+    "file": "assets/pinguecula-2015-stock-BETOzNTS.jpg",
+    "src": "src/photos/archive-articles/pinguecula-2015-stock.jpg"
+  },
+  "src/photos/archive-articles/pterygium-2015-stock.jpg": {
+    "file": "assets/pterygium-2015-stock-4kIwdtgm.jpg",
+    "src": "src/photos/archive-articles/pterygium-2015-stock.jpg"
+  },
+  "src/photos/archive-articles/scleral-lens-2870.jpg": {
+    "file": "assets/scleral-lens-2870-YpxaHj10.jpg",
+    "src": "src/photos/archive-articles/scleral-lens-2870.jpg"
+  },
+  "src/photos/archive-articles/scleral-lens-2872.jpg": {
+    "file": "assets/scleral-lens-2872-kzZPaig3.jpg",
+    "src": "src/photos/archive-articles/scleral-lens-2872.jpg"
+  },
+  "src/photos/archive-articles/stock-2538.jpg": {
+    "file": "assets/stock-2538-DnSsj6Zz.jpg",
+    "src": "src/photos/archive-articles/stock-2538.jpg"
+  },
+  "src/photos/archive-articles/therapeutic-1.jpg": {
+    "file": "assets/therapeutic-1-DcfINKTI.jpg",
+    "src": "src/photos/archive-articles/therapeutic-1.jpg"
+  },
+  "src/photos/archive-articles/therapeutic-2.jpg": {
+    "file": "assets/therapeutic-2-IPWLGqm3.jpg",
+    "src": "src/photos/archive-articles/therapeutic-2.jpg"
+  },
+  "src/photos/archive-articles/topography-1.jpg": {
+    "file": "assets/topography-1-DyAemfLS.jpg",
+    "src": "src/photos/archive-articles/topography-1.jpg"
+  },
+  "src/photos/archive-articles/topography-2.jpg": {
+    "file": "assets/topography-2-XFWLpyy7.jpg",
+    "src": "src/photos/archive-articles/topography-2.jpg"
+  },
+  "src/photos/archive-articles/topography-3.jpg": {
+    "file": "assets/topography-3-5UbKlji2.jpg",
+    "src": "src/photos/archive-articles/topography-3.jpg"
+  },
+  "src/photos/article-figures/101-1.webp": {
+    "file": "assets/101-1-Cv0UuqxQ.webp",
+    "src": "src/photos/article-figures/101-1.webp"
+  },
+  "src/photos/article-figures/11-2.webp": {
+    "file": "assets/11-2-DtONPolV.webp",
+    "src": "src/photos/article-figures/11-2.webp"
+  },
+  "src/photos/article-figures/116-1.webp": {
+    "file": "assets/116-1-BUcUTUkw.webp",
+    "src": "src/photos/article-figures/116-1.webp"
+  },
+  "src/photos/article-figures/117-1.webp": {
+    "file": "assets/117-1-D3_UOGv9.webp",
+    "src": "src/photos/article-figures/117-1.webp"
+  },
+  "src/photos/article-figures/118-1.webp": {
+    "file": "assets/118-1-BT8Wcdrf.webp",
+    "src": "src/photos/article-figures/118-1.webp"
+  },
+  "src/photos/article-figures/12-1.webp": {
+    "file": "assets/12-1-Cw4zDqx2.webp",
+    "src": "src/photos/article-figures/12-1.webp"
+  },
+  "src/photos/article-figures/13-1.webp": {
+    "file": "assets/13-1-BmJ5FNX3.webp",
+    "src": "src/photos/article-figures/13-1.webp"
+  },
+  "src/photos/article-figures/19-1.webp": {
+    "file": "assets/19-1-BE39Ncwe.webp",
+    "src": "src/photos/article-figures/19-1.webp"
+  },
+  "src/photos/article-figures/20-1.webp": {
+    "file": "assets/20-1-Cp1qex91.webp",
+    "src": "src/photos/article-figures/20-1.webp"
+  },
+  "src/photos/article-figures/24-1.webp": {
+    "file": "assets/24-1-BzcXibYr.webp",
+    "src": "src/photos/article-figures/24-1.webp"
+  },
+  "src/photos/article-figures/25-1.webp": {
+    "file": "assets/25-1-DCC0Eg8e.webp",
+    "src": "src/photos/article-figures/25-1.webp"
+  },
+  "src/photos/article-figures/25-2.webp": {
+    "file": "assets/25-2-CmD7jhgz.webp",
+    "src": "src/photos/article-figures/25-2.webp"
+  },
+  "src/photos/article-figures/26-1.webp": {
+    "file": "assets/26-1-C1xZ4hN2.webp",
+    "src": "src/photos/article-figures/26-1.webp"
+  },
+  "src/photos/article-figures/26-2.webp": {
+    "file": "assets/26-2-DMVq8ySB.webp",
+    "src": "src/photos/article-figures/26-2.webp"
+  },
+  "src/photos/article-figures/27-1.webp": {
+    "file": "assets/27-1-BL0AwhX8.webp",
+    "src": "src/photos/article-figures/27-1.webp"
+  },
+  "src/photos/article-figures/41-1.webp": {
+    "file": "assets/41-1-Cq4o2xeh.webp",
+    "src": "src/photos/article-figures/41-1.webp"
+  },
+  "src/photos/article-figures/46-1.webp": {
+    "file": "assets/46-1-Fr3vfhc2.webp",
+    "src": "src/photos/article-figures/46-1.webp"
+  },
+  "src/photos/article-figures/46-2.webp": {
+    "file": "assets/46-2-DnC1-Uhw.webp",
+    "src": "src/photos/article-figures/46-2.webp"
+  },
+  "src/photos/article-figures/48-2.webp": {
+    "file": "assets/48-2-BGS_iV-k.webp",
+    "src": "src/photos/article-figures/48-2.webp"
+  },
+  "src/photos/article-figures/49-2.webp": {
+    "file": "assets/49-2-CNtXDymH.webp",
+    "src": "src/photos/article-figures/49-2.webp"
+  },
+  "src/photos/article-figures/55-1.webp": {
+    "file": "assets/55-1-jmosJTiy.webp",
+    "src": "src/photos/article-figures/55-1.webp"
+  },
+  "src/photos/article-figures/56-1.webp": {
+    "file": "assets/56-1-DxtB3yO1.webp",
+    "src": "src/photos/article-figures/56-1.webp"
+  },
+  "src/photos/article-figures/57-1.webp": {
+    "file": "assets/57-1-C1r10zAD.webp",
+    "src": "src/photos/article-figures/57-1.webp"
+  },
+  "src/photos/article-figures/96-1.webp": {
+    "file": "assets/96-1-DGtzIrxN.webp",
+    "src": "src/photos/article-figures/96-1.webp"
+  },
+  "src/photos/article-figures/98-pubmed-record.jpg": {
+    "file": "assets/98-pubmed-record-DuUXqins.jpg",
+    "src": "src/photos/article-figures/98-pubmed-record.jpg"
+  },
+  "src/photos/article-figures/99-1.webp": {
+    "file": "assets/99-1-YmWsLG-J.webp",
+    "src": "src/photos/article-figures/99-1.webp"
+  },
+  "src/photos/article-figures/99-2.webp": {
+    "file": "assets/99-2-Dla3BaJ_.webp",
+    "src": "src/photos/article-figures/99-2.webp"
+  },
+  "src/photos/catalog-journals/abo.webp": {
+    "file": "assets/abo-Cmx3VnUQ.webp",
+    "src": "src/photos/catalog-journals/abo.webp"
+  },
+  "src/photos/catalog-journals/ajo-case-reports.webp": {
+    "file": "assets/ajo-case-reports-D9M8ROFm.webp",
+    "src": "src/photos/catalog-journals/ajo-case-reports.webp"
+  },
+  "src/photos/catalog-journals/ajo.webp": {
+    "file": "assets/ajo-CaqAhaa9.webp",
+    "src": "src/photos/catalog-journals/ajo.webp"
+  },
+  "src/photos/catalog-journals/bjo.webp": {
+    "file": "assets/bjo-CXHTRPmC.webp",
+    "src": "src/photos/catalog-journals/bjo.webp"
+  },
+  "src/photos/catalog-journals/ceoph.webp": {
+    "file": "assets/ceoph-iN9Kzkcb.webp",
+    "src": "src/photos/catalog-journals/ceoph.webp"
+  },
+  "src/photos/catalog-journals/ceopt.webp": {
+    "file": "assets/ceopt-zk1_RqCw.webp",
+    "src": "src/photos/catalog-journals/ceopt.webp"
+  },
+  "src/photos/catalog-journals/cer.webp": {
+    "file": "assets/cer-nxOuVjhF.webp",
+    "src": "src/photos/catalog-journals/cer.webp"
+  },
+  "src/photos/catalog-journals/clae.webp": {
+    "file": "assets/clae-DkMGxGev.webp",
+    "src": "src/photos/catalog-journals/clae.webp"
+  },
+  "src/photos/catalog-journals/cls.webp": {
+    "file": "assets/cls-CJKInI5w.webp",
+    "src": "src/photos/catalog-journals/cls.webp"
+  },
+  "src/photos/catalog-journals/coaci.webp": {
+    "file": "assets/coaci-Lmvq-wUp.webp",
+    "src": "src/photos/catalog-journals/coaci.webp"
+  },
+  "src/photos/catalog-journals/cop.webp": {
+    "file": "assets/cop-Bf1iceXh.webp",
+    "src": "src/photos/catalog-journals/cop.webp"
+  },
+  "src/photos/catalog-journals/ecl.webp": {
+    "file": "assets/ecl-DUuopHiz.webp",
+    "src": "src/photos/catalog-journals/ecl.webp"
+  },
+  "src/photos/catalog-journals/eji.webp": {
+    "file": "assets/eji-CtPkHaJ0.webp",
+    "src": "src/photos/catalog-journals/eji.webp"
+  },
+  "src/photos/catalog-journals/ejo.webp": {
+    "file": "assets/ejo-CPXJINSo.webp",
+    "src": "src/photos/catalog-journals/ejo.webp"
+  },
+  "src/photos/catalog-journals/eye.webp": {
+    "file": "assets/eye-BwMdNDpT.webp",
+    "src": "src/photos/catalog-journals/eye.webp"
+  },
+  "src/photos/catalog-journals/global.webp": {
+    "file": "assets/global-DLRGjKiK.webp",
+    "src": "src/photos/catalog-journals/global.webp"
+  },
+  "src/photos/catalog-journals/graefe.webp": {
+    "file": "assets/graefe-B_uuElg7.webp",
+    "src": "src/photos/catalog-journals/graefe.webp"
+  },
+  "src/photos/catalog-journals/harefuah.webp": {
+    "file": "assets/harefuah-DxTfq0VA.webp",
+    "src": "src/photos/catalog-journals/harefuah.webp"
+  },
+  "src/photos/catalog-journals/ijk.webp": {
+    "file": "assets/ijk-BPF9EBAn.webp",
+    "src": "src/photos/catalog-journals/ijk.webp"
+  },
+  "src/photos/catalog-journals/ijo.webp": {
+    "file": "assets/ijo-CI8w8dCj.webp",
+    "src": "src/photos/catalog-journals/ijo.webp"
+  },
+  "src/photos/catalog-journals/ijrv.webp": {
+    "file": "assets/ijrv-CkZkHLdy.webp",
+    "src": "src/photos/catalog-journals/ijrv.webp"
+  },
+  "src/photos/catalog-journals/international-ophthalmology.webp": {
+    "file": "assets/international-ophthalmology-Bd3BKYp2.webp",
+    "src": "src/photos/catalog-journals/international-ophthalmology.webp"
+  },
+  "src/photos/catalog-journals/iovs.webp": {
+    "file": "assets/iovs-uFRezy31.webp",
+    "src": "src/photos/catalog-journals/iovs.webp"
+  },
+  "src/photos/catalog-journals/jaapos.webp": {
+    "file": "assets/jaapos-yEiHdHdx.webp",
+    "src": "src/photos/catalog-journals/jaapos.webp"
+  },
+  "src/photos/catalog-journals/jcm.webp": {
+    "file": "assets/jcm-Ddzm48R7.webp",
+    "src": "src/photos/catalog-journals/jcm.webp"
+  },
+  "src/photos/catalog-journals/jinfl.webp": {
+    "file": "assets/jinfl-CWd4lfFS.webp",
+    "src": "src/photos/catalog-journals/jinfl.webp"
+  },
+  "src/photos/catalog-journals/jmcr.webp": {
+    "file": "assets/jmcr-EGtjuZot.webp",
+    "src": "src/photos/catalog-journals/jmcr.webp"
+  },
+  "src/photos/catalog-journals/jo.webp": {
+    "file": "assets/jo-NpFsr-qb.webp",
+    "src": "src/photos/catalog-journals/jo.webp"
+  },
+  "src/photos/catalog-journals/joii.webp": {
+    "file": "assets/joii-CVdd1_n6.webp",
+    "src": "src/photos/catalog-journals/joii.webp"
+  },
+  "src/photos/catalog-journals/jpos.webp": {
+    "file": "assets/jpos-IIKHLLwj.webp",
+    "src": "src/photos/catalog-journals/jpos.webp"
+  },
+  "src/photos/catalog-journals/jtos.webp": {
+    "file": "assets/jtos-BTWTNrqN.webp",
+    "src": "src/photos/catalog-journals/jtos.webp"
+  },
+  "src/photos/catalog-journals/kjo.webp": {
+    "file": "assets/kjo-gjlzJqdX.webp",
+    "src": "src/photos/catalog-journals/kjo.webp"
+  },
+  "src/photos/catalog-journals/medicine.webp": {
+    "file": "assets/medicine-DUlgTDeZ.webp",
+    "src": "src/photos/catalog-journals/medicine.webp"
+  },
+  "src/photos/catalog-journals/mil.webp": {
+    "file": "assets/mil-B3O6_Etq.webp",
+    "src": "src/photos/catalog-journals/mil.webp"
+  },
+  "src/photos/catalog-journals/neurolint.webp": {
+    "file": "assets/neurolint-YB30nQ0l.webp",
+    "src": "src/photos/catalog-journals/neurolint.webp"
+  },
+  "src/photos/catalog-journals/ophth-bmc.webp": {
+    "file": "assets/ophth-bmc-Cc1-FkH1.webp",
+    "src": "src/photos/catalog-journals/ophth-bmc.webp"
+  },
+  "src/photos/catalog-journals/opr.webp": {
+    "file": "assets/opr-Cq6KM9Hy.webp",
+    "src": "src/photos/catalog-journals/opr.webp"
+  },
+  "src/photos/catalog-journals/opth.webp": {
+    "file": "assets/opth-DBTyBkZ8.webp",
+    "src": "src/photos/catalog-journals/opth.webp"
+  },
+  "src/photos/catalog-journals/opto.webp": {
+    "file": "assets/opto-m92Bq3g-.webp",
+    "src": "src/photos/catalog-journals/opto.webp"
+  },
+  "src/photos/catalog-journals/ovs.webp": {
+    "file": "assets/ovs-DSL41hwv.webp",
+    "src": "src/photos/catalog-journals/ovs.webp"
+  },
+  "src/photos/catalog-journals/prs.webp": {
+    "file": "assets/prs-DihXUN41.webp",
+    "src": "src/photos/catalog-journals/prs.webp"
+  },
+  "src/photos/catalog-journals/strab.webp": {
+    "file": "assets/strab-B_9ZKA9O.webp",
+    "src": "src/photos/catalog-journals/strab.webp"
+  },
+  "src/photos/catalog-journals/tjo.webp": {
+    "file": "assets/tjo-C0_hYa5z.webp",
+    "src": "src/photos/catalog-journals/tjo.webp"
+  },
+  "src/photos/catalog-journals/turkj.webp": {
+    "file": "assets/turkj-BqxlStMW.webp",
+    "src": "src/photos/catalog-journals/turkj.webp"
+  },
+  "src/photos/catalog-journals/vision.webp": {
+    "file": "assets/vision-Cv9QqS3b.webp",
+    "src": "src/photos/catalog-journals/vision.webp"
+  },
+  "src/photos/catalog-paper-headings/100-heading.webp": {
+    "file": "assets/100-heading-BQ6S3PQv.webp",
+    "src": "src/photos/catalog-paper-headings/100-heading.webp"
+  },
+  "src/photos/catalog-paper-headings/101-heading.webp": {
+    "file": "assets/101-heading-0-VrtaVs.webp",
+    "src": "src/photos/catalog-paper-headings/101-heading.webp"
+  },
+  "src/photos/catalog-paper-headings/104-byline.webp": {
+    "file": "assets/104-byline-48Bd2Ipa.webp",
+    "src": "src/photos/catalog-paper-headings/104-byline.webp"
+  },
+  "src/photos/catalog-paper-headings/104-heading.webp": {
+    "file": "assets/104-heading-4n8rdPjv.webp",
+    "src": "src/photos/catalog-paper-headings/104-heading.webp"
+  },
+  "src/photos/catalog-paper-headings/105-heading.webp": {
+    "file": "assets/105-heading-OULMKdnc.webp",
+    "src": "src/photos/catalog-paper-headings/105-heading.webp"
+  },
+  "src/photos/catalog-paper-headings/106-heading.webp": {
+    "file": "assets/106-heading-Dq4_EtBg.webp",
+    "src": "src/photos/catalog-paper-headings/106-heading.webp"
+  },
+  "src/photos/catalog-paper-headings/11-heading.webp": {
+    "file": "assets/11-heading-BInscUci.webp",
+    "src": "src/photos/catalog-paper-headings/11-heading.webp"
+  },
+  "src/photos/catalog-paper-headings/116-heading.webp": {
+    "file": "assets/116-heading-DCGgjGxJ.webp",
+    "src": "src/photos/catalog-paper-headings/116-heading.webp"
+  },
+  "src/photos/catalog-paper-headings/117-heading.webp": {
+    "file": "assets/117-heading-D3Ocq6yS.webp",
+    "src": "src/photos/catalog-paper-headings/117-heading.webp"
+  },
+  "src/photos/catalog-paper-headings/118-heading.webp": {
+    "file": "assets/118-heading-DBf1PYjU.webp",
+    "src": "src/photos/catalog-paper-headings/118-heading.webp"
+  },
+  "src/photos/catalog-paper-headings/12-heading.webp": {
+    "file": "assets/12-heading-Dizzvayg.webp",
+    "src": "src/photos/catalog-paper-headings/12-heading.webp"
+  },
+  "src/photos/catalog-paper-headings/13-heading.webp": {
+    "file": "assets/13-heading-CG8WTjhL.webp",
+    "src": "src/photos/catalog-paper-headings/13-heading.webp"
+  },
+  "src/photos/catalog-paper-headings/15-heading.webp": {
+    "file": "assets/15-heading-DpO2kq0r.webp",
+    "src": "src/photos/catalog-paper-headings/15-heading.webp"
+  },
+  "src/photos/catalog-paper-headings/18-heading.webp": {
+    "file": "assets/18-heading-CFw_6ed-.webp",
+    "src": "src/photos/catalog-paper-headings/18-heading.webp"
+  },
+  "src/photos/catalog-paper-headings/19-heading.webp": {
+    "file": "assets/19-heading-Qm6DmoaC.webp",
+    "src": "src/photos/catalog-paper-headings/19-heading.webp"
+  },
+  "src/photos/catalog-paper-headings/20-heading.webp": {
+    "file": "assets/20-heading-DjPEQxtS.webp",
+    "src": "src/photos/catalog-paper-headings/20-heading.webp"
+  },
+  "src/photos/catalog-paper-headings/22-heading.webp": {
+    "file": "assets/22-heading-DRX7NxlF.webp",
+    "src": "src/photos/catalog-paper-headings/22-heading.webp"
+  },
+  "src/photos/catalog-paper-headings/24-heading.webp": {
+    "file": "assets/24-heading-CJu1iJI5.webp",
+    "src": "src/photos/catalog-paper-headings/24-heading.webp"
+  },
+  "src/photos/catalog-paper-headings/25-heading.webp": {
+    "file": "assets/25-heading-Dy-atcwg.webp",
+    "src": "src/photos/catalog-paper-headings/25-heading.webp"
+  },
+  "src/photos/catalog-paper-headings/26-heading.webp": {
+    "file": "assets/26-heading-DWVhml8d.webp",
+    "src": "src/photos/catalog-paper-headings/26-heading.webp"
+  },
+  "src/photos/catalog-paper-headings/27-heading.webp": {
+    "file": "assets/27-heading-Co3NKoFA.webp",
+    "src": "src/photos/catalog-paper-headings/27-heading.webp"
+  },
+  "src/photos/catalog-paper-headings/30-byline.webp": {
+    "file": "assets/30-byline-DqhUQ8kG.webp",
+    "src": "src/photos/catalog-paper-headings/30-byline.webp"
+  },
+  "src/photos/catalog-paper-headings/30-heading.webp": {
+    "file": "assets/30-heading-DHOE3kmW.webp",
+    "src": "src/photos/catalog-paper-headings/30-heading.webp"
+  },
+  "src/photos/catalog-paper-headings/31-heading.webp": {
+    "file": "assets/31-heading-UUPxrTtI.webp",
+    "src": "src/photos/catalog-paper-headings/31-heading.webp"
+  },
+  "src/photos/catalog-paper-headings/32-heading.webp": {
+    "file": "assets/32-heading-CqWAb-nx.webp",
+    "src": "src/photos/catalog-paper-headings/32-heading.webp"
+  },
+  "src/photos/catalog-paper-headings/35-heading.webp": {
+    "file": "assets/35-heading-X_QPXDwv.webp",
+    "src": "src/photos/catalog-paper-headings/35-heading.webp"
+  },
+  "src/photos/catalog-paper-headings/39-byline.webp": {
+    "file": "assets/39-byline-Cz0eyUho.webp",
+    "src": "src/photos/catalog-paper-headings/39-byline.webp"
+  },
+  "src/photos/catalog-paper-headings/39-heading.webp": {
+    "file": "assets/39-heading-Bgt-gNvj.webp",
+    "src": "src/photos/catalog-paper-headings/39-heading.webp"
+  },
+  "src/photos/catalog-paper-headings/4-heading.webp": {
+    "file": "assets/4-heading-CcerEDS3.webp",
+    "src": "src/photos/catalog-paper-headings/4-heading.webp"
+  },
+  "src/photos/catalog-paper-headings/41-heading.webp": {
+    "file": "assets/41-heading-DaIFh6fx.webp",
+    "src": "src/photos/catalog-paper-headings/41-heading.webp"
+  },
+  "src/photos/catalog-paper-headings/46-heading.webp": {
+    "file": "assets/46-heading-BDQCxf5I.webp",
+    "src": "src/photos/catalog-paper-headings/46-heading.webp"
+  },
+  "src/photos/catalog-paper-headings/47-heading.webp": {
+    "file": "assets/47-heading-CjOy6gE6.webp",
+    "src": "src/photos/catalog-paper-headings/47-heading.webp"
+  },
+  "src/photos/catalog-paper-headings/48-heading.webp": {
+    "file": "assets/48-heading-BuzD0gK9.webp",
+    "src": "src/photos/catalog-paper-headings/48-heading.webp"
+  },
+  "src/photos/catalog-paper-headings/49-heading.webp": {
+    "file": "assets/49-heading-Dl-WtyDU.webp",
+    "src": "src/photos/catalog-paper-headings/49-heading.webp"
+  },
+  "src/photos/catalog-paper-headings/5-byline.webp": {
+    "file": "assets/5-byline-B9AdTH1R.webp",
+    "src": "src/photos/catalog-paper-headings/5-byline.webp"
+  },
+  "src/photos/catalog-paper-headings/5-heading.webp": {
+    "file": "assets/5-heading-CAaf-3uQ.webp",
+    "src": "src/photos/catalog-paper-headings/5-heading.webp"
+  },
+  "src/photos/catalog-paper-headings/55-heading.webp": {
+    "file": "assets/55-heading-CCtNUGMR.webp",
+    "src": "src/photos/catalog-paper-headings/55-heading.webp"
+  },
+  "src/photos/catalog-paper-headings/56-heading.webp": {
+    "file": "assets/56-heading-fE9mBdUE.webp",
+    "src": "src/photos/catalog-paper-headings/56-heading.webp"
+  },
+  "src/photos/catalog-paper-headings/57-heading.webp": {
+    "file": "assets/57-heading-PKrWcF0n.webp",
+    "src": "src/photos/catalog-paper-headings/57-heading.webp"
+  },
+  "src/photos/catalog-paper-headings/59-heading.webp": {
+    "file": "assets/59-heading-JenYE1DT.webp",
+    "src": "src/photos/catalog-paper-headings/59-heading.webp"
+  },
+  "src/photos/catalog-paper-headings/60-heading.webp": {
+    "file": "assets/60-heading-CleOZ9Xq.webp",
+    "src": "src/photos/catalog-paper-headings/60-heading.webp"
+  },
+  "src/photos/catalog-paper-headings/61-heading.webp": {
+    "file": "assets/61-heading-B_nQgMiW.webp",
+    "src": "src/photos/catalog-paper-headings/61-heading.webp"
+  },
+  "src/photos/catalog-paper-headings/62-heading.webp": {
+    "file": "assets/62-heading-CuVnsn5D.webp",
+    "src": "src/photos/catalog-paper-headings/62-heading.webp"
+  },
+  "src/photos/catalog-paper-headings/63-heading.webp": {
+    "file": "assets/63-heading-eyzgGrIO.webp",
+    "src": "src/photos/catalog-paper-headings/63-heading.webp"
+  },
+  "src/photos/catalog-paper-headings/64-heading.webp": {
+    "file": "assets/64-heading-BtE11l4j.webp",
+    "src": "src/photos/catalog-paper-headings/64-heading.webp"
+  },
+  "src/photos/catalog-paper-headings/68-heading.webp": {
+    "file": "assets/68-heading-BifcDN6a.webp",
+    "src": "src/photos/catalog-paper-headings/68-heading.webp"
+  },
+  "src/photos/catalog-paper-headings/7-heading.webp": {
+    "file": "assets/7-heading-CQxd9JE-.webp",
+    "src": "src/photos/catalog-paper-headings/7-heading.webp"
+  },
+  "src/photos/catalog-paper-headings/70-heading.webp": {
+    "file": "assets/70-heading-rGxC3hcG.webp",
+    "src": "src/photos/catalog-paper-headings/70-heading.webp"
+  },
+  "src/photos/catalog-paper-headings/71-heading.webp": {
+    "file": "assets/71-heading-Dbdb6irU.webp",
+    "src": "src/photos/catalog-paper-headings/71-heading.webp"
+  },
+  "src/photos/catalog-paper-headings/73-heading.webp": {
+    "file": "assets/73-heading-BBdR1bQj.webp",
+    "src": "src/photos/catalog-paper-headings/73-heading.webp"
+  },
+  "src/photos/catalog-paper-headings/75-byline.webp": {
+    "file": "assets/75-byline-D3kp5yQL.webp",
+    "src": "src/photos/catalog-paper-headings/75-byline.webp"
+  },
+  "src/photos/catalog-paper-headings/75-heading.webp": {
+    "file": "assets/75-heading-CJTtNul4.webp",
+    "src": "src/photos/catalog-paper-headings/75-heading.webp"
+  },
+  "src/photos/catalog-paper-headings/77-heading.webp": {
+    "file": "assets/77-heading-B04Qmu50.webp",
+    "src": "src/photos/catalog-paper-headings/77-heading.webp"
+  },
+  "src/photos/catalog-paper-headings/79-heading.webp": {
+    "file": "assets/79-heading-D3K-SvEn.webp",
+    "src": "src/photos/catalog-paper-headings/79-heading.webp"
+  },
+  "src/photos/catalog-paper-headings/80-heading.webp": {
+    "file": "assets/80-heading-Bpq0-7PW.webp",
+    "src": "src/photos/catalog-paper-headings/80-heading.webp"
+  },
+  "src/photos/catalog-paper-headings/83-heading.webp": {
+    "file": "assets/83-heading-D4viynz3.webp",
+    "src": "src/photos/catalog-paper-headings/83-heading.webp"
+  },
+  "src/photos/catalog-paper-headings/84-heading.webp": {
+    "file": "assets/84-heading-DE3TpT7_.webp",
+    "src": "src/photos/catalog-paper-headings/84-heading.webp"
+  },
+  "src/photos/catalog-paper-headings/85-heading.webp": {
+    "file": "assets/85-heading-dvfDnKmF.webp",
+    "src": "src/photos/catalog-paper-headings/85-heading.webp"
+  },
+  "src/photos/catalog-paper-headings/89-heading.webp": {
+    "file": "assets/89-heading-Bx6gFD_j.webp",
+    "src": "src/photos/catalog-paper-headings/89-heading.webp"
+  },
+  "src/photos/catalog-paper-headings/90-byline.webp": {
+    "file": "assets/90-byline-B1d7WoZs.webp",
+    "src": "src/photos/catalog-paper-headings/90-byline.webp"
+  },
+  "src/photos/catalog-paper-headings/90-heading.webp": {
+    "file": "assets/90-heading-Es0xmudg.webp",
+    "src": "src/photos/catalog-paper-headings/90-heading.webp"
+  },
+  "src/photos/catalog-paper-headings/92-heading.webp": {
+    "file": "assets/92-heading-B9q2Srzw.webp",
+    "src": "src/photos/catalog-paper-headings/92-heading.webp"
+  },
+  "src/photos/catalog-paper-headings/93-heading.webp": {
+    "file": "assets/93-heading-BizBacsb.webp",
+    "src": "src/photos/catalog-paper-headings/93-heading.webp"
+  },
+  "src/photos/catalog-paper-headings/94-heading.webp": {
+    "file": "assets/94-heading-0mduB_O5.webp",
+    "src": "src/photos/catalog-paper-headings/94-heading.webp"
+  },
+  "src/photos/catalog-paper-headings/95-heading.webp": {
+    "file": "assets/95-heading-CmDQr3e_.webp",
+    "src": "src/photos/catalog-paper-headings/95-heading.webp"
+  },
+  "src/photos/catalog-paper-headings/96-heading.webp": {
+    "file": "assets/96-heading-Dfw4rUg1.webp",
+    "src": "src/photos/catalog-paper-headings/96-heading.webp"
+  },
+  "src/photos/catalog-paper-headings/99-heading.webp": {
+    "file": "assets/99-heading-D0s0aqA7.webp",
+    "src": "src/photos/catalog-paper-headings/99-heading.webp"
+  },
+  "src/photos/clsi/2007-tearscope.jpg": {
+    "file": "assets/2007-tearscope-CczsVnot.jpg",
+    "src": "src/photos/clsi/2007-tearscope.jpg"
+  },
+  "src/photos/clsi/2007-workshop-board.jpg": {
+    "file": "assets/2007-workshop-board-Bz5LY45Z.jpg",
+    "src": "src/photos/clsi/2007-workshop-board.jpg"
+  },
+  "src/photos/clsi/2007-workshop-colour-discs.jpg": {
+    "file": "assets/2007-workshop-colour-discs-BOJnp_iz.jpg",
+    "src": "src/photos/clsi/2007-workshop-colour-discs.jpg"
+  },
+  "src/photos/clsi/2007-workshop-diagram.jpg": {
+    "file": "assets/2007-workshop-diagram-D4NxKIV-.jpg",
+    "src": "src/photos/clsi/2007-workshop-diagram.jpg"
+  },
+  "src/photos/clsi/2007-workshop-instrument.jpg": {
+    "file": "assets/2007-workshop-instrument-D7G03_JN.jpg",
+    "src": "src/photos/clsi/2007-workshop-instrument.jpg"
+  },
+  "src/photos/clsi/2007-workshop-materials.jpg": {
+    "file": "assets/2007-workshop-materials-BNvOe8sA.jpg",
+    "src": "src/photos/clsi/2007-workshop-materials.jpg"
+  },
+  "src/photos/clsi/2007-workshop-test-kit.jpg": {
+    "file": "assets/2007-workshop-test-kit-DM91l6Bq.jpg",
+    "src": "src/photos/clsi/2007-workshop-test-kit.jpg"
+  },
+  "src/photos/clsi/2007-workshop-test-strips.jpg": {
+    "file": "assets/2007-workshop-test-strips-DgKmKiSe.jpg",
+    "src": "src/photos/clsi/2007-workshop-test-strips.jpg"
+  },
+  "src/photos/clsi/2011-attendees.jpg": {
+    "file": "assets/2011-attendees-BKgsr2a_.jpg",
+    "src": "src/photos/clsi/2011-attendees.jpg"
+  },
+  "src/photos/clsi/2011-conference.jpg": {
+    "file": "assets/2011-conference-D0eHG3yT.jpg",
+    "src": "src/photos/clsi/2011-conference.jpg"
+  },
+  "src/photos/clsi/2012-plenary.jpg": {
+    "file": "assets/2012-plenary-C7mviaWh.jpg",
+    "src": "src/photos/clsi/2012-plenary.jpg"
+  },
+  "src/photos/clsi/2012-program.jpg": {
+    "file": "assets/2012-program-CIYT0WEb.jpg",
+    "src": "src/photos/clsi/2012-program.jpg"
+  },
+  "src/photos/clsi/2012-reception.jpg": {
+    "file": "assets/2012-reception-D2m8QB5K.jpg",
+    "src": "src/photos/clsi/2012-reception.jpg"
+  },
+  "src/photos/clsi/2013-plenary.jpg": {
+    "file": "assets/2013-plenary-KMXTpOpY.jpg",
+    "src": "src/photos/clsi/2013-plenary.jpg"
+  },
+  "src/photos/clsi/2013-poster-room.jpg": {
+    "file": "assets/2013-poster-room-DdWWQ2Fd.jpg",
+    "src": "src/photos/clsi/2013-poster-room.jpg"
+  },
+  "src/photos/clsi/2013-program.png": {
+    "file": "assets/2013-program-_Omu5raT.png",
+    "src": "src/photos/clsi/2013-program.png"
+  },
+  "src/photos/clsi/2016-registration-notice.jpg": {
+    "file": "assets/2016-registration-notice-l3kAEpbc.jpg",
+    "src": "src/photos/clsi/2016-registration-notice.jpg"
+  },
+  "src/photos/clsi/archive-shared-audience.jpg": {
+    "file": "assets/archive-shared-audience-BweYV-aY.jpg",
+    "src": "src/photos/clsi/archive-shared-audience.jpg"
+  },
+  "src/photos/fb-conference/2016-coffee-break.jpg": {
+    "file": "assets/2016-coffee-break-Qu6XapyU.jpg",
+    "src": "src/photos/fb-conference/2016-coffee-break.jpg"
+  },
+  "src/photos/fb-conference/2016-photo-booth.jpg": {
+    "file": "assets/2016-photo-booth-BK-fGiIz.jpg",
+    "src": "src/photos/fb-conference/2016-photo-booth.jpg"
+  },
+  "src/photos/fb-conference/2018-exhibition-lunch.jpg": {
+    "file": "assets/2018-exhibition-lunch-CkgwCvti.jpg",
+    "src": "src/photos/fb-conference/2018-exhibition-lunch.jpg"
+  },
+  "src/photos/fb-conference/2018-registration.jpg": {
+    "file": "assets/2018-registration-BeDFko6K.jpg",
+    "src": "src/photos/fb-conference/2018-registration.jpg"
+  },
+  "src/photos/fb-conference/2019-avenue-entrance.jpg": {
+    "file": "assets/2019-avenue-entrance-Cy2_JYo5.jpg",
+    "src": "src/photos/fb-conference/2019-avenue-entrance.jpg"
+  },
+  "src/photos/fb-conference/2019-equipment-stand.jpg": {
+    "file": "assets/2019-equipment-stand-ydLyZShS.jpg",
+    "src": "src/photos/fb-conference/2019-equipment-stand.jpg"
+  },
+  "src/photos/fb-conference/2022-poster-session.jpg": {
+    "file": "assets/2022-poster-session-DRggxb5i.jpg",
+    "src": "src/photos/fb-conference/2022-poster-session.jpg"
+  },
+  "src/photos/fb-conference/2024-lecture-hall.jpg": {
+    "file": "assets/2024-lecture-hall-1gVrtnk5.jpg",
+    "src": "src/photos/fb-conference/2024-lecture-hall.jpg"
+  },
+  "src/photos/fb-conference/2025-banquet-hall.jpg": {
+    "file": "assets/2025-banquet-hall-DXdkF5YY.jpg",
+    "src": "src/photos/fb-conference/2025-banquet-hall.jpg"
+  },
+  "src/photos/issues/eye-2016-heading.jpg": {
+    "file": "assets/eye-2016-heading-BlK4SMUw.jpg",
+    "src": "src/photos/issues/eye-2016-heading.jpg"
+  },
+  "src/photos/issues/eye-2016.jpg": {
+    "file": "assets/eye-2016-BYuzYPWw.jpg",
+    "src": "src/photos/issues/eye-2016.jpg"
+  },
+  "src/photos/issues/eye-2017-heading.jpg": {
+    "file": "assets/eye-2017-heading-CMWL5-9M.jpg",
+    "src": "src/photos/issues/eye-2017-heading.jpg"
+  },
+  "src/photos/issues/eye-2017.jpg": {
+    "file": "assets/eye-2017-ByeP3t7p.jpg",
+    "src": "src/photos/issues/eye-2017.jpg"
+  },
+  "src/photos/issues/eye-2018-alt.jpg": {
+    "file": "assets/eye-2018-alt-4sVmdIpt.jpg",
+    "src": "src/photos/issues/eye-2018-alt.jpg"
+  },
+  "src/photos/issues/eye-2018-heading.jpg": {
+    "file": "assets/eye-2018-heading-Dn5uz-4W.jpg",
+    "src": "src/photos/issues/eye-2018-heading.jpg"
+  },
+  "src/photos/issues/eye-2018.jpg": {
+    "file": "assets/eye-2018-mciRJjni.jpg",
+    "src": "src/photos/issues/eye-2018.jpg"
+  },
+  "src/photos/issues/eye-2019-jan-heading.jpg": {
+    "file": "assets/eye-2019-jan-heading-BwzVse6U.jpg",
+    "src": "src/photos/issues/eye-2019-jan-heading.jpg"
+  },
+  "src/photos/issues/eye-2019-jan.jpg": {
+    "file": "assets/eye-2019-jan-B4DFMCLL.jpg",
+    "src": "src/photos/issues/eye-2019-jan.jpg"
+  },
+  "src/photos/issues/eye-2019-june-alt.jpg": {
+    "file": "assets/eye-2019-june-alt-C-USRRUU.jpg",
+    "src": "src/photos/issues/eye-2019-june-alt.jpg"
+  },
+  "src/photos/issues/eye-2019-june-heading.jpg": {
+    "file": "assets/eye-2019-june-heading-BBCoY3sg.jpg",
+    "src": "src/photos/issues/eye-2019-june-heading.jpg"
+  },
+  "src/photos/issues/eye-2019-june.jpg": {
+    "file": "assets/eye-2019-june-YbtBI0yD.jpg",
+    "src": "src/photos/issues/eye-2019-june.jpg"
+  },
+  "src/photos/issues/eye-2020-heading.jpg": {
+    "file": "assets/eye-2020-heading-B4Ul8tI3.jpg",
+    "src": "src/photos/issues/eye-2020-heading.jpg"
+  },
+  "src/photos/issues/eye-2020.jpg": {
+    "file": "assets/eye-2020-De9Uky4w.jpg",
+    "src": "src/photos/issues/eye-2020.jpg"
+  },
+  "src/photos/issues/eye-2025-heading.jpg": {
+    "file": "assets/eye-2025-heading-BfxFisiJ.jpg",
+    "src": "src/photos/issues/eye-2025-heading.jpg"
+  },
+  "src/photos/issues/eye-2025.jpg": {
+    "file": "assets/eye-2025-DrSBunW-.jpg",
+    "src": "src/photos/issues/eye-2025.jpg"
+  },
+  "src/photos/issues/kc-2017.jpg": {
+    "file": "assets/kc-2017-CArJEov8.jpg",
+    "src": "src/photos/issues/kc-2017.jpg"
+  },
+  "src/photos/issues/kc-2018.jpg": {
+    "file": "assets/kc-2018-DzcI6VoU.jpg",
+    "src": "src/photos/issues/kc-2018.jpg"
+  },
+  "src/photos/issues/kc-2019.jpg": {
+    "file": "assets/kc-2019-CaGGGAwt.jpg",
+    "src": "src/photos/issues/kc-2019.jpg"
+  },
+  "src/photos/issues/nir-editor-portrait.jpg": {
+    "file": "assets/nir-editor-portrait-ChLuY-u_.jpg",
+    "src": "src/photos/issues/nir-editor-portrait.jpg"
+  },
+  "src/photos/issues/optik-2017.jpg": {
+    "file": "assets/optik-2017-Df5qxBMC.jpg",
+    "src": "src/photos/issues/optik-2017.jpg"
+  },
+  "src/photos/issues/selected-2014.jpg": {
+    "file": "assets/selected-2014-Ce6z0CHe.jpg",
+    "src": "src/photos/issues/selected-2014.jpg"
+  },
+  "src/photos/journals/ajo-case-reports.webp": {
+    "file": "assets/ajo-case-reports-BpNdNQ1x.webp",
+    "src": "src/photos/journals/ajo-case-reports.webp"
+  },
+  "src/photos/journals/eye.webp": {
+    "file": "assets/eye-lol9CCVO.webp",
+    "src": "src/photos/journals/eye.webp"
+  },
+  "src/photos/journals/international-ophthalmology.webp": {
+    "file": "assets/international-ophthalmology-C0NRDEfR.webp",
+    "src": "src/photos/journals/international-ophthalmology.webp"
+  },
+  "src/photos/journals/iovs.webp": {
+    "file": "assets/iovs-DcefSHsi.webp",
+    "src": "src/photos/journals/iovs.webp"
+  },
+  "src/photos/legacy-media/bcla-exhibit.jpg": {
+    "file": "assets/bcla-exhibit-B7NTVHs6.jpg",
+    "src": "src/photos/legacy-media/bcla-exhibit.jpg"
+  },
+  "src/photos/legacy-media/bcla-sign.jpg": {
+    "file": "assets/bcla-sign-l1oxRdsE.jpg",
+    "src": "src/photos/legacy-media/bcla-sign.jpg"
+  },
+  "src/photos/legacy-media/exam-instrument-support.jpg": {
+    "file": "assets/exam-instrument-support-Cb7i6ngw.jpg",
+    "src": "src/photos/legacy-media/exam-instrument-support.jpg"
+  },
+  "src/photos/legacy-media/lens-case.jpg": {
+    "file": "assets/lens-case-BIb76j50.jpg",
+    "src": "src/photos/legacy-media/lens-case.jpg"
+  },
+  "src/photos/legacy-media/lens-solution-bottle.jpg": {
+    "file": "assets/lens-solution-bottle-i2qzo1Pd.jpg",
+    "src": "src/photos/legacy-media/lens-solution-bottle.jpg"
+  },
+  "src/photos/legacy-media/optical-exam-instrument.jpg": {
+    "file": "assets/optical-exam-instrument-C1uOvtqx.jpg",
+    "src": "src/photos/legacy-media/optical-exam-instrument.jpg"
+  },
+  "src/photos/legacy-media/paired-camera-instruments.jpg": {
+    "file": "assets/paired-camera-instruments-D4SkSEeh.jpg",
+    "src": "src/photos/legacy-media/paired-camera-instruments.jpg"
+  },
+  "src/photos/legacy-media/phoropter.jpg": {
+    "file": "assets/phoropter-CKOxvQhH.jpg",
+    "src": "src/photos/legacy-media/phoropter.jpg"
+  },
+  "src/photos/legacy-media/slit-lamp.jpg": {
+    "file": "assets/slit-lamp-DWfJKh6p.jpg",
+    "src": "src/photos/legacy-media/slit-lamp.jpg"
+  },
+  "src/photos/legacy-media/trial-lens-set.jpg": {
+    "file": "assets/trial-lens-set-CsKJ3igV.jpg",
+    "src": "src/photos/legacy-media/trial-lens-set.jpg"
+  },
+  "src/photos/nir-portrait.jpg": {
+    "file": "assets/nir-portrait-DlDDxsYg.jpg",
+    "src": "src/photos/nir-portrait.jpg"
+  },
+  "src/photos/tvci-2014/picture-1.jpg": {
+    "file": "assets/picture-1-Bns3m3iW.jpg",
+    "src": "src/photos/tvci-2014/picture-1.jpg"
+  },
+  "src/photos/tvci-2014/picture-2.jpg": {
+    "file": "assets/picture-2-D8n0xzX6.jpg",
+    "src": "src/photos/tvci-2014/picture-2.jpg"
+  },
+  "src/photos/tvci-2014/picture-3.jpg": {
+    "file": "assets/picture-3-ByS7TkcW.jpg",
+    "src": "src/photos/tvci-2014/picture-3.jpg"
+  },
+  "src/photos/tvci-2014/picture-4.jpg": {
+    "file": "assets/picture-4-BDyuvGa0.jpg",
+    "src": "src/photos/tvci-2014/picture-4.jpg"
+  },
+  "src/photos/tvci-2014/picture-5.jpg": {
+    "file": "assets/picture-5-ASl6AZBZ.jpg",
+    "src": "src/photos/tvci-2014/picture-5.jpg"
+  },
+  "src/photos/tvci-2014/picture-6.jpg": {
+    "file": "assets/picture-6-CYHfkJvB.jpg",
+    "src": "src/photos/tvci-2014/picture-6.jpg"
+  },
+  "src/photos/tvci-2014/picture-7.jpg": {
+    "file": "assets/picture-7-C5YluhKd.jpg",
+    "src": "src/photos/tvci-2014/picture-7.jpg"
+  }
+}
