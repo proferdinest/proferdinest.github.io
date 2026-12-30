@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://proferdinest.github.io/sitemap.xml
+Sitemap: https://prof-nir.co.il/sitemap.xml
