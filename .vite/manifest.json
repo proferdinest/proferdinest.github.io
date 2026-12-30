@@ -1,11 +1,11 @@
 {
   "index.html": {
-    "file": "assets/index-Cv-RJWDM.js",
+    "file": "assets/index-BIQSFa6o.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
     "css": [
-      "assets/index-Dkk9j0Xw.css"
+      "assets/index-B5wq4IgS.css"
     ],
     "assets": [
       "assets/101-1-Cv0UuqxQ.webp",
@@ -117,16 +117,39 @@
       "assets/scleral-lens-2872-kzZPaig3.jpg",
       "assets/therapeutic-1-DcfINKTI.jpg",
       "assets/therapeutic-2-IPWLGqm3.jpg",
-      "assets/bcla-exhibit-B7NTVHs6.jpg",
+      "assets/2013_12_cornea-BNFwfFAu.jpg",
+      "assets/2013_12_dr-nir-erdinest-calnder-mobile-DB-45k6R.jpg",
+      "assets/2014_01_BCLA-2013-Dr-nir-erdinest-2-Mobile-Custom-e1395069938885-3MQiqvg7.jpg",
+      "assets/2014_01_BCLA-2013-Dr-nir-erdinest-2-Mobile-Custom-DtBUF0Rg.jpg",
       "assets/bcla-sign-l1oxRdsE.jpg",
       "assets/lens-case-BIb76j50.jpg",
+      "assets/2014_01_dr-nir-erdinest-m.d-eye-optometrist-19-DFYy3Vbj.jpg",
+      "assets/lens-solution-bottle-i2qzo1Pd.jpg",
+      "assets/phoropter-CKOxvQhH.jpg",
+      "assets/trial-lens-set-CsKJ3igV.jpg",
+      "assets/picture-1-Bns3m3iW.jpg",
+      "assets/picture-3-ByS7TkcW.jpg",
+      "assets/picture-4-BDyuvGa0.jpg",
+      "assets/picture-5-ASl6AZBZ.jpg",
+      "assets/2014_04_EHA-2013-Dr-Nir-erdinest-1-CnVPA643.jpg",
+      "assets/2014_04_dr-nir-erdinest-2323-Custom-DHLYoMFs.jpg",
+      "assets/2014_04_dr-nir-erdinest-soft-k-1-BqASaHdH.jpg",
+      "assets/2014_04_dr-nir-erdinest-soft-k-2-CI40udX2.jpg",
+      "assets/2014_04_dr-nir-erdinest1-CI9WNvDs.jpg",
+      "assets/2014_04_rose-k-dr-nir-erdinest-5aY26GL_.png",
+      "assets/2014_06_-e1582501374686-CckAb_0t.png",
+      "assets/2014_06_dsc_0020-custom-WcUW-HG7.jpg",
+      "assets/2014_06_dsc_0112-custom-Ce2ObYk5.jpg",
+      "assets/2014_06_ilya-o-pic2-custom-BzoDVShj.jpg",
+      "assets/2014_10_Dr-Nir-Erdinest-Custom-DaAC1WCx.jpg",
+      "assets/2015_02_dr-nir-erdinest-L-7WoWl8.png",
+      "assets/2018_01_tech-CS-mrlh3.jpg",
+      "assets/2019_05_dr-nir-erdinest-mobile-C_MUGN-I.jpg",
+      "assets/bcla-exhibit-B7NTVHs6.jpg",
       "assets/paired-camera-instruments-D4SkSEeh.jpg",
       "assets/optical-exam-instrument-C1uOvtqx.jpg",
       "assets/exam-instrument-support-Cb7i6ngw.jpg",
       "assets/slit-lamp-DWfJKh6p.jpg",
-      "assets/lens-solution-bottle-i2qzo1Pd.jpg",
-      "assets/phoropter-CKOxvQhH.jpg",
-      "assets/trial-lens-set-CsKJ3igV.jpg",
       "assets/2016-photo-booth-BK-fGiIz.jpg",
       "assets/2016-coffee-break-Qu6XapyU.jpg",
       "assets/2018-exhibition-lunch-CkgwCvti.jpg",
@@ -144,11 +167,16 @@
       "assets/2007-tearscope-CczsVnot.jpg",
       "assets/2016-registration-notice-l3kAEpbc.jpg",
       "assets/2013_12_2013-dr-nir-erdinest-2-mobile-CB3DAzbr.jpg",
-      "assets/picture-1-Bns3m3iW.jpg",
+      "assets/2014_03_dr-nir-erdinest-contact-lenses-eurolens-1-poDe7Oz5.jpg",
+      "assets/2014_03_dr-nir-erdinest-contact-lenses-eurolens-2-D_7fVK3X.jpg",
+      "assets/2014_03_dr-nir-erdinest-contact-lenses-eurolens-3-DNeO7e5f.jpg",
+      "assets/2014_03_dr-nir-erdinest-contact-lenses-eurolens-4-HJFfKwNj.jpg",
+      "assets/2014_03_dr-nir-erdinest-contact-lenses-eurolens-5-A5z-eI9_.jpg",
+      "assets/2014_03_dr-nir-erdinest-contact-lenses-eurolens-6-DCBMUpxB.jpg",
+      "assets/2014_03_dr-nir-erdinest-contact-lenses-eurolens-7-CUNFC2E3.jpg",
+      "assets/2014_04_contact-lens-dr-nir-erdinest-D5ko45lh.jpg",
+      "assets/2014_04_dr-nir-erdinest-DjZBOGuf.jpg",
       "assets/picture-2-D8n0xzX6.jpg",
-      "assets/picture-3-ByS7TkcW.jpg",
-      "assets/picture-4-BDyuvGa0.jpg",
-      "assets/picture-5-ASl6AZBZ.jpg",
       "assets/picture-6-CYHfkJvB.jpg",
       "assets/picture-7-C5YluhKd.jpg",
       "assets/2011-attendees-BKgsr2a_.jpg",
@@ -773,6 +801,154 @@
     "file": "assets/2013_12_2013-dr-nir-erdinest-2-mobile-CB3DAzbr.jpg",
     "src": "src/photos/clsi-archive/2013_12_2013-dr-nir-erdinest-2-mobile.jpg"
   },
+  "src/photos/clsi-archive/2013_12_cornea.jpg": {
+    "file": "assets/2013_12_cornea-BNFwfFAu.jpg",
+    "src": "src/photos/clsi-archive/2013_12_cornea.jpg"
+  },
+  "src/photos/clsi-archive/2013_12_dr-nir-erdinest-calnder-mobile.jpg": {
+    "file": "assets/2013_12_dr-nir-erdinest-calnder-mobile-DB-45k6R.jpg",
+    "src": "src/photos/clsi-archive/2013_12_dr-nir-erdinest-calnder-mobile.jpg"
+  },
+  "src/photos/clsi-archive/2014_01_BCLA-2013-Dr-nir-erdinest-2-Mobile-Custom-e1395069938885.jpg": {
+    "file": "assets/2014_01_BCLA-2013-Dr-nir-erdinest-2-Mobile-Custom-e1395069938885-3MQiqvg7.jpg",
+    "src": "src/photos/clsi-archive/2014_01_BCLA-2013-Dr-nir-erdinest-2-Mobile-Custom-e1395069938885.jpg"
+  },
+  "src/photos/clsi-archive/2014_01_BCLA-2013-Dr-nir-erdinest-2-Mobile-Custom.jpg": {
+    "file": "assets/2014_01_BCLA-2013-Dr-nir-erdinest-2-Mobile-Custom-DtBUF0Rg.jpg",
+    "src": "src/photos/clsi-archive/2014_01_BCLA-2013-Dr-nir-erdinest-2-Mobile-Custom.jpg"
+  },
+  "src/photos/clsi-archive/2014_01_BCLA-2013-Dr-nir-erdinest-Custom.jpg": {
+    "file": "assets/bcla-sign-l1oxRdsE.jpg",
+    "src": "src/photos/clsi-archive/2014_01_BCLA-2013-Dr-nir-erdinest-Custom.jpg"
+  },
+  "src/photos/clsi-archive/2014_01_dr-nir-erdinest-m.d-eye-optometrist-1.jpg": {
+    "file": "assets/lens-case-BIb76j50.jpg",
+    "src": "src/photos/clsi-archive/2014_01_dr-nir-erdinest-m.d-eye-optometrist-1.jpg"
+  },
+  "src/photos/clsi-archive/2014_01_dr-nir-erdinest-m.d-eye-optometrist-19.jpg": {
+    "file": "assets/2014_01_dr-nir-erdinest-m.d-eye-optometrist-19-DFYy3Vbj.jpg",
+    "src": "src/photos/clsi-archive/2014_01_dr-nir-erdinest-m.d-eye-optometrist-19.jpg"
+  },
+  "src/photos/clsi-archive/2014_01_dr-nir-erdinest-m.d-eye-optometrist-21.jpg": {
+    "file": "assets/lens-solution-bottle-i2qzo1Pd.jpg",
+    "src": "src/photos/clsi-archive/2014_01_dr-nir-erdinest-m.d-eye-optometrist-21.jpg"
+  },
+  "src/photos/clsi-archive/2014_01_dr-nir-erdinest-m.d-eye-optometrist-4.jpg": {
+    "file": "assets/phoropter-CKOxvQhH.jpg",
+    "src": "src/photos/clsi-archive/2014_01_dr-nir-erdinest-m.d-eye-optometrist-4.jpg"
+  },
+  "src/photos/clsi-archive/2014_01_dr-nir-erdinest-m.d-eye-optometrist-6.jpg": {
+    "file": "assets/trial-lens-set-CsKJ3igV.jpg",
+    "src": "src/photos/clsi-archive/2014_01_dr-nir-erdinest-m.d-eye-optometrist-6.jpg"
+  },
+  "src/photos/clsi-archive/2014_02_dr-nir-erdinest-picture-1.jpg": {
+    "file": "assets/picture-1-Bns3m3iW.jpg",
+    "src": "src/photos/clsi-archive/2014_02_dr-nir-erdinest-picture-1.jpg"
+  },
+  "src/photos/clsi-archive/2014_02_dr-nir-erdinest-picture-3.jpg": {
+    "file": "assets/picture-3-ByS7TkcW.jpg",
+    "src": "src/photos/clsi-archive/2014_02_dr-nir-erdinest-picture-3.jpg"
+  },
+  "src/photos/clsi-archive/2014_02_dr-nir-erdinest-picture-4.jpg": {
+    "file": "assets/picture-4-BDyuvGa0.jpg",
+    "src": "src/photos/clsi-archive/2014_02_dr-nir-erdinest-picture-4.jpg"
+  },
+  "src/photos/clsi-archive/2014_02_dr-nir-erdinest-picture-5.jpg": {
+    "file": "assets/picture-5-ASl6AZBZ.jpg",
+    "src": "src/photos/clsi-archive/2014_02_dr-nir-erdinest-picture-5.jpg"
+  },
+  "src/photos/clsi-archive/2014_03_dr-nir-erdinest-contact-lenses-eurolens-1.jpg": {
+    "file": "assets/2014_03_dr-nir-erdinest-contact-lenses-eurolens-1-poDe7Oz5.jpg",
+    "src": "src/photos/clsi-archive/2014_03_dr-nir-erdinest-contact-lenses-eurolens-1.jpg"
+  },
+  "src/photos/clsi-archive/2014_03_dr-nir-erdinest-contact-lenses-eurolens-2.jpg": {
+    "file": "assets/2014_03_dr-nir-erdinest-contact-lenses-eurolens-2-D_7fVK3X.jpg",
+    "src": "src/photos/clsi-archive/2014_03_dr-nir-erdinest-contact-lenses-eurolens-2.jpg"
+  },
+  "src/photos/clsi-archive/2014_03_dr-nir-erdinest-contact-lenses-eurolens-3.jpg": {
+    "file": "assets/2014_03_dr-nir-erdinest-contact-lenses-eurolens-3-DNeO7e5f.jpg",
+    "src": "src/photos/clsi-archive/2014_03_dr-nir-erdinest-contact-lenses-eurolens-3.jpg"
+  },
+  "src/photos/clsi-archive/2014_03_dr-nir-erdinest-contact-lenses-eurolens-4.jpg": {
+    "file": "assets/2014_03_dr-nir-erdinest-contact-lenses-eurolens-4-HJFfKwNj.jpg",
+    "src": "src/photos/clsi-archive/2014_03_dr-nir-erdinest-contact-lenses-eurolens-4.jpg"
+  },
+  "src/photos/clsi-archive/2014_03_dr-nir-erdinest-contact-lenses-eurolens-5.jpg": {
+    "file": "assets/2014_03_dr-nir-erdinest-contact-lenses-eurolens-5-A5z-eI9_.jpg",
+    "src": "src/photos/clsi-archive/2014_03_dr-nir-erdinest-contact-lenses-eurolens-5.jpg"
+  },
+  "src/photos/clsi-archive/2014_03_dr-nir-erdinest-contact-lenses-eurolens-6.jpg": {
+    "file": "assets/2014_03_dr-nir-erdinest-contact-lenses-eurolens-6-DCBMUpxB.jpg",
+    "src": "src/photos/clsi-archive/2014_03_dr-nir-erdinest-contact-lenses-eurolens-6.jpg"
+  },
+  "src/photos/clsi-archive/2014_03_dr-nir-erdinest-contact-lenses-eurolens-7.jpg": {
+    "file": "assets/2014_03_dr-nir-erdinest-contact-lenses-eurolens-7-CUNFC2E3.jpg",
+    "src": "src/photos/clsi-archive/2014_03_dr-nir-erdinest-contact-lenses-eurolens-7.jpg"
+  },
+  "src/photos/clsi-archive/2014_04_EHA-2013-Dr-Nir-erdinest-1.jpg": {
+    "file": "assets/2014_04_EHA-2013-Dr-Nir-erdinest-1-CnVPA643.jpg",
+    "src": "src/photos/clsi-archive/2014_04_EHA-2013-Dr-Nir-erdinest-1.jpg"
+  },
+  "src/photos/clsi-archive/2014_04_contact-lens-dr-nir-erdinest.jpg": {
+    "file": "assets/2014_04_contact-lens-dr-nir-erdinest-D5ko45lh.jpg",
+    "src": "src/photos/clsi-archive/2014_04_contact-lens-dr-nir-erdinest.jpg"
+  },
+  "src/photos/clsi-archive/2014_04_dr-nir-erdinest-2323-Custom.jpg": {
+    "file": "assets/2014_04_dr-nir-erdinest-2323-Custom-DHLYoMFs.jpg",
+    "src": "src/photos/clsi-archive/2014_04_dr-nir-erdinest-2323-Custom.jpg"
+  },
+  "src/photos/clsi-archive/2014_04_dr-nir-erdinest-soft-k-1.jpg": {
+    "file": "assets/2014_04_dr-nir-erdinest-soft-k-1-BqASaHdH.jpg",
+    "src": "src/photos/clsi-archive/2014_04_dr-nir-erdinest-soft-k-1.jpg"
+  },
+  "src/photos/clsi-archive/2014_04_dr-nir-erdinest-soft-k-2.jpg": {
+    "file": "assets/2014_04_dr-nir-erdinest-soft-k-2-CI40udX2.jpg",
+    "src": "src/photos/clsi-archive/2014_04_dr-nir-erdinest-soft-k-2.jpg"
+  },
+  "src/photos/clsi-archive/2014_04_dr-nir-erdinest.jpg": {
+    "file": "assets/2014_04_dr-nir-erdinest-DjZBOGuf.jpg",
+    "src": "src/photos/clsi-archive/2014_04_dr-nir-erdinest.jpg"
+  },
+  "src/photos/clsi-archive/2014_04_dr-nir-erdinest1.jpg": {
+    "file": "assets/2014_04_dr-nir-erdinest1-CI9WNvDs.jpg",
+    "src": "src/photos/clsi-archive/2014_04_dr-nir-erdinest1.jpg"
+  },
+  "src/photos/clsi-archive/2014_04_rose-k-dr-nir-erdinest.png": {
+    "file": "assets/2014_04_rose-k-dr-nir-erdinest-5aY26GL_.png",
+    "src": "src/photos/clsi-archive/2014_04_rose-k-dr-nir-erdinest.png"
+  },
+  "src/photos/clsi-archive/2014_06_-e1582501374686.png": {
+    "file": "assets/2014_06_-e1582501374686-CckAb_0t.png",
+    "src": "src/photos/clsi-archive/2014_06_-e1582501374686.png"
+  },
+  "src/photos/clsi-archive/2014_06_dsc_0020-custom.jpg": {
+    "file": "assets/2014_06_dsc_0020-custom-WcUW-HG7.jpg",
+    "src": "src/photos/clsi-archive/2014_06_dsc_0020-custom.jpg"
+  },
+  "src/photos/clsi-archive/2014_06_dsc_0112-custom.jpg": {
+    "file": "assets/2014_06_dsc_0112-custom-Ce2ObYk5.jpg",
+    "src": "src/photos/clsi-archive/2014_06_dsc_0112-custom.jpg"
+  },
+  "src/photos/clsi-archive/2014_06_ilya-o-pic2-custom.jpg": {
+    "file": "assets/2014_06_ilya-o-pic2-custom-BzoDVShj.jpg",
+    "src": "src/photos/clsi-archive/2014_06_ilya-o-pic2-custom.jpg"
+  },
+  "src/photos/clsi-archive/2014_10_Dr-Nir-Erdinest-Custom.jpg": {
+    "file": "assets/2014_10_Dr-Nir-Erdinest-Custom-DaAC1WCx.jpg",
+    "src": "src/photos/clsi-archive/2014_10_Dr-Nir-Erdinest-Custom.jpg"
+  },
+  "src/photos/clsi-archive/2015_02_dr-nir-erdinest.png": {
+    "file": "assets/2015_02_dr-nir-erdinest-L-7WoWl8.png",
+    "src": "src/photos/clsi-archive/2015_02_dr-nir-erdinest.png"
+  },
+  "src/photos/clsi-archive/2018_01_tech.jpg": {
+    "file": "assets/2018_01_tech-CS-mrlh3.jpg",
+    "src": "src/photos/clsi-archive/2018_01_tech.jpg"
+  },
+  "src/photos/clsi-archive/2019_05_dr-nir-erdinest-mobile.jpg": {
+    "file": "assets/2019_05_dr-nir-erdinest-mobile-C_MUGN-I.jpg",
+    "src": "src/photos/clsi-archive/2019_05_dr-nir-erdinest-mobile.jpg"
+  },
   "src/photos/clsi/2007-tearscope.jpg": {
     "file": "assets/2007-tearscope-CczsVnot.jpg",
     "src": "src/photos/clsi/2007-tearscope.jpg"
@@ -991,7 +1167,7 @@
   },
   "src/photos/legacy-media/bcla-sign.jpg": {
     "file": "assets/bcla-sign-l1oxRdsE.jpg",
-    "src": "src/photos/legacy-media/bcla-sign.jpg"
+    "src": "src/photos/clsi-archive/2014_01_BCLA-2013-Dr-nir-erdinest-Custom.jpg"
   },
   "src/photos/legacy-media/exam-instrument-support.jpg": {
     "file": "assets/exam-instrument-support-Cb7i6ngw.jpg",
@@ -999,11 +1175,11 @@
   },
   "src/photos/legacy-media/lens-case.jpg": {
     "file": "assets/lens-case-BIb76j50.jpg",
-    "src": "src/photos/legacy-media/lens-case.jpg"
+    "src": "src/photos/clsi-archive/2014_01_dr-nir-erdinest-m.d-eye-optometrist-1.jpg"
   },
   "src/photos/legacy-media/lens-solution-bottle.jpg": {
     "file": "assets/lens-solution-bottle-i2qzo1Pd.jpg",
-    "src": "src/photos/legacy-media/lens-solution-bottle.jpg"
+    "src": "src/photos/clsi-archive/2014_01_dr-nir-erdinest-m.d-eye-optometrist-21.jpg"
   },
   "src/photos/legacy-media/optical-exam-instrument.jpg": {
     "file": "assets/optical-exam-instrument-C1uOvtqx.jpg",
@@ -1015,7 +1191,7 @@
   },
   "src/photos/legacy-media/phoropter.jpg": {
     "file": "assets/phoropter-CKOxvQhH.jpg",
-    "src": "src/photos/legacy-media/phoropter.jpg"
+    "src": "src/photos/clsi-archive/2014_01_dr-nir-erdinest-m.d-eye-optometrist-4.jpg"
   },
   "src/photos/legacy-media/slit-lamp.jpg": {
     "file": "assets/slit-lamp-DWfJKh6p.jpg",
@@ -1023,7 +1199,7 @@
   },
   "src/photos/legacy-media/trial-lens-set.jpg": {
     "file": "assets/trial-lens-set-CsKJ3igV.jpg",
-    "src": "src/photos/legacy-media/trial-lens-set.jpg"
+    "src": "src/photos/clsi-archive/2014_01_dr-nir-erdinest-m.d-eye-optometrist-6.jpg"
   },
   "src/photos/nir-portrait.jpg": {
     "file": "assets/nir-portrait-DlDDxsYg.jpg",
@@ -1031,7 +1207,7 @@
   },
   "src/photos/tvci-2014/picture-1.jpg": {
     "file": "assets/picture-1-Bns3m3iW.jpg",
-    "src": "src/photos/tvci-2014/picture-1.jpg"
+    "src": "src/photos/clsi-archive/2014_02_dr-nir-erdinest-picture-1.jpg"
   },
   "src/photos/tvci-2014/picture-2.jpg": {
     "file": "assets/picture-2-D8n0xzX6.jpg",
@@ -1039,15 +1215,15 @@
   },
   "src/photos/tvci-2014/picture-3.jpg": {
     "file": "assets/picture-3-ByS7TkcW.jpg",
-    "src": "src/photos/tvci-2014/picture-3.jpg"
+    "src": "src/photos/clsi-archive/2014_02_dr-nir-erdinest-picture-3.jpg"
   },
   "src/photos/tvci-2014/picture-4.jpg": {
     "file": "assets/picture-4-BDyuvGa0.jpg",
-    "src": "src/photos/tvci-2014/picture-4.jpg"
+    "src": "src/photos/clsi-archive/2014_02_dr-nir-erdinest-picture-4.jpg"
   },
   "src/photos/tvci-2014/picture-5.jpg": {
     "file": "assets/picture-5-ASl6AZBZ.jpg",
-    "src": "src/photos/tvci-2014/picture-5.jpg"
+    "src": "src/photos/clsi-archive/2014_02_dr-nir-erdinest-picture-5.jpg"
   },
   "src/photos/tvci-2014/picture-6.jpg": {
     "file": "assets/picture-6-CYHfkJvB.jpg",
