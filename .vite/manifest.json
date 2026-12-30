@@ -1,11 +1,11 @@
 {
   "index.html": {
-    "file": "assets/index-CDUpJy4j.js",
+    "file": "assets/index-D1OPPPzq.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
     "css": [
-      "assets/index-BJmmy_CN.css"
+      "assets/index-nwOdabMP.css"
     ],
     "assets": [
       "assets/101-1-Cv0UuqxQ.webp",
@@ -190,8 +190,28 @@
       "assets/2007-workshop-test-strips-DgKmKiSe.jpg",
       "assets/2007-workshop-colour-discs-BOJnp_iz.jpg",
       "assets/2007-workshop-test-kit-DM91l6Bq.jpg",
-      "assets/nir-portrait-DlDDxsYg.jpg"
+      "assets/nir-portrait-DlDDxsYg.jpg",
+      "assets/FrankRuhlLibre-he-DI6KQ-EX.woff2",
+      "assets/FrankRuhlLibre-lat-gL3h_YCz.woff2",
+      "assets/Assistant-he-xjFeJKcj.woff2",
+      "assets/Assistant-lat-YBnnBc3v.woff2"
     ]
+  },
+  "src/fonts/Assistant-he.woff2": {
+    "file": "assets/Assistant-he-xjFeJKcj.woff2",
+    "src": "src/fonts/Assistant-he.woff2"
+  },
+  "src/fonts/Assistant-lat.woff2": {
+    "file": "assets/Assistant-lat-YBnnBc3v.woff2",
+    "src": "src/fonts/Assistant-lat.woff2"
+  },
+  "src/fonts/FrankRuhlLibre-he.woff2": {
+    "file": "assets/FrankRuhlLibre-he-DI6KQ-EX.woff2",
+    "src": "src/fonts/FrankRuhlLibre-he.woff2"
+  },
+  "src/fonts/FrankRuhlLibre-lat.woff2": {
+    "file": "assets/FrankRuhlLibre-lat-gL3h_YCz.woff2",
+    "src": "src/fonts/FrankRuhlLibre-lat.woff2"
   },
   "src/photos/archive-articles/indications-1.jpg": {
     "file": "assets/indications-1-8EGzXLXm.jpg",
