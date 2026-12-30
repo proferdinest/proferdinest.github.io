@@ -1,6 +1,6 @@
 {
   "index.html": {
-    "file": "assets/index-N8jCYOae.js",
+    "file": "assets/index-bRj8ZS5k.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
@@ -184,6 +184,7 @@
       "assets/conf2026-352-BmMnPnV1.jpg",
       "assets/conf2026-425-D8sO_ntB.jpg",
       "assets/conf2026-677-2rY2grd6.jpg",
+      "assets/booklet-BkJh4mlq.jpg",
       "assets/2011-attendees-BKgsr2a_.jpg",
       "assets/2013-plenary-KMXTpOpY.jpg",
       "assets/2013-poster-room-DdWWQ2Fd.jpg",
@@ -1045,6 +1046,10 @@
   "src/photos/clsi/archive-shared-audience.jpg": {
     "file": "assets/archive-shared-audience-BweYV-aY.jpg",
     "src": "src/photos/clsi/archive-shared-audience.jpg"
+  },
+  "src/photos/conf2026/booklet.jpg": {
+    "file": "assets/booklet-BkJh4mlq.jpg",
+    "src": "src/photos/conf2026/booklet.jpg"
   },
   "src/photos/conf2026/conf2026-34.jpg": {
     "file": "assets/conf2026-34-BJPUkJaX.jpg",
