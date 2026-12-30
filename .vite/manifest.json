@@ -1,6 +1,6 @@
 {
   "index.html": {
-    "file": "assets/index-Zidh8gPu.js",
+    "file": "assets/index-Cv-RJWDM.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
@@ -143,6 +143,7 @@
       "assets/2007-workshop-diagram-D4NxKIV-.jpg",
       "assets/2007-tearscope-CczsVnot.jpg",
       "assets/2016-registration-notice-l3kAEpbc.jpg",
+      "assets/2013_12_2013-dr-nir-erdinest-2-mobile-CB3DAzbr.jpg",
       "assets/picture-1-Bns3m3iW.jpg",
       "assets/picture-2-D8n0xzX6.jpg",
       "assets/picture-3-ByS7TkcW.jpg",
@@ -764,6 +765,14 @@
     "file": "assets/99-heading-D0s0aqA7.webp",
     "src": "src/photos/catalog-paper-headings/99-heading.webp"
   },
+  "src/photos/clsi-archive/2013_12_2012-dr-nir-erdinest-2.jpg": {
+    "file": "assets/2012-plenary-C7mviaWh.jpg",
+    "src": "src/photos/clsi-archive/2013_12_2012-dr-nir-erdinest-2.jpg"
+  },
+  "src/photos/clsi-archive/2013_12_2013-dr-nir-erdinest-2-mobile.jpg": {
+    "file": "assets/2013_12_2013-dr-nir-erdinest-2-mobile-CB3DAzbr.jpg",
+    "src": "src/photos/clsi-archive/2013_12_2013-dr-nir-erdinest-2-mobile.jpg"
+  },
   "src/photos/clsi/2007-tearscope.jpg": {
     "file": "assets/2007-tearscope-CczsVnot.jpg",
     "src": "src/photos/clsi/2007-tearscope.jpg"
@@ -806,7 +815,7 @@
   },
   "src/photos/clsi/2012-plenary.jpg": {
     "file": "assets/2012-plenary-C7mviaWh.jpg",
-    "src": "src/photos/clsi/2012-plenary.jpg"
+    "src": "src/photos/clsi-archive/2013_12_2012-dr-nir-erdinest-2.jpg"
   },
   "src/photos/clsi/2012-program.jpg": {
     "file": "assets/2012-program-CIYT0WEb.jpg",
