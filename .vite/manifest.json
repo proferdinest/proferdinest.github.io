@@ -1,11 +1,11 @@
 {
   "index.html": {
-    "file": "assets/index-CV0aDay8.js",
+    "file": "assets/index-ZAK0ri42.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
     "css": [
-      "assets/index-Bz7tCuma.css"
+      "assets/index-_g8kXhKZ.css"
     ],
     "assets": [
       "assets/101-1-Cv0UuqxQ.webp",
@@ -185,6 +185,12 @@
       "assets/conf2026-425-D8sO_ntB.jpg",
       "assets/conf2026-677-2rY2grd6.jpg",
       "assets/booklet-BkJh4mlq.jpg",
+      "assets/g001-entrance-B6lBUGX6.jpg",
+      "assets/g001-entrance-thumb-ZP_KWJN6.jpg",
+      "assets/g012-registration-BLTU7480.jpg",
+      "assets/g012-registration-thumb-Dz0bOZyJ.jpg",
+      "assets/g051-branding-D-HNenfE.jpg",
+      "assets/g051-branding-thumb-Bj1uPuds.jpg",
       "assets/2011-attendees-BKgsr2a_.jpg",
       "assets/2013-plenary-KMXTpOpY.jpg",
       "assets/2013-poster-room-DdWWQ2Fd.jpg",
@@ -1066,6 +1072,30 @@
   "src/photos/conf2026/conf2026-677.jpg": {
     "file": "assets/conf2026-677-2rY2grd6.jpg",
     "src": "src/photos/conf2026/conf2026-677.jpg"
+  },
+  "src/photos/conf2026/gallery/g001-entrance-thumb.jpg": {
+    "file": "assets/g001-entrance-thumb-ZP_KWJN6.jpg",
+    "src": "src/photos/conf2026/gallery/g001-entrance-thumb.jpg"
+  },
+  "src/photos/conf2026/gallery/g001-entrance.jpg": {
+    "file": "assets/g001-entrance-B6lBUGX6.jpg",
+    "src": "src/photos/conf2026/gallery/g001-entrance.jpg"
+  },
+  "src/photos/conf2026/gallery/g012-registration-thumb.jpg": {
+    "file": "assets/g012-registration-thumb-Dz0bOZyJ.jpg",
+    "src": "src/photos/conf2026/gallery/g012-registration-thumb.jpg"
+  },
+  "src/photos/conf2026/gallery/g012-registration.jpg": {
+    "file": "assets/g012-registration-BLTU7480.jpg",
+    "src": "src/photos/conf2026/gallery/g012-registration.jpg"
+  },
+  "src/photos/conf2026/gallery/g051-branding-thumb.jpg": {
+    "file": "assets/g051-branding-thumb-Bj1uPuds.jpg",
+    "src": "src/photos/conf2026/gallery/g051-branding-thumb.jpg"
+  },
+  "src/photos/conf2026/gallery/g051-branding.jpg": {
+    "file": "assets/g051-branding-D-HNenfE.jpg",
+    "src": "src/photos/conf2026/gallery/g051-branding.jpg"
   },
   "src/photos/conf2026/poster-2026.jpg": {
     "file": "assets/poster-2026-DnXa9uL-.jpg",
