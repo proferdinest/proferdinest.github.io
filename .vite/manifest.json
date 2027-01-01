@@ -1,6 +1,6 @@
 {
   "index.html": {
-    "file": "assets/index-iEGE5W08.js",
+    "file": "assets/index-Du3gWECl.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
@@ -1582,6 +1582,86 @@
       "assets/2007-workshop-test-strips-DgKmKiSe.jpg",
       "assets/2007-workshop-colour-discs-BOJnp_iz.jpg",
       "assets/2007-workshop-test-kit-DM91l6Bq.jpg",
+      "assets/001-DUQFp-_s.jpg",
+      "assets/001-thumb-CG1JtL30.jpg",
+      "assets/002-CSLoO7Fo.jpg",
+      "assets/002-thumb-BChTdHoO.jpg",
+      "assets/003-BGdzyWAX.jpg",
+      "assets/003-thumb-CpzAsyIm.jpg",
+      "assets/004-DTycNWUF.jpg",
+      "assets/004-thumb-C_2MnUXg.jpg",
+      "assets/005-CbVyD1qT.jpg",
+      "assets/005-thumb-BMTr0te4.jpg",
+      "assets/006-CgZPdvIz.jpg",
+      "assets/006-thumb-DV5hbqaO.jpg",
+      "assets/007-CLy4cKdA.jpg",
+      "assets/007-thumb-BeDpwAJb.jpg",
+      "assets/008-ZEKvKTCA.jpg",
+      "assets/008-thumb-BBTLSLPL.jpg",
+      "assets/001-DXWeEBs7.jpg",
+      "assets/001-thumb-mBi3WmS2.jpg",
+      "assets/002-D_6htI3I.jpg",
+      "assets/002-thumb-C6w3asY6.jpg",
+      "assets/003-D6EQVJ-z.jpg",
+      "assets/003-thumb-Bte9Ri4j.jpg",
+      "assets/004-Cjd33n57.jpg",
+      "assets/004-thumb-QMvl-Eg5.jpg",
+      "assets/005-BYXPrdmk.jpg",
+      "assets/005-thumb-CjbKSORD.jpg",
+      "assets/006-CDaHBUR-.jpg",
+      "assets/006-thumb-C0GO9pcB.jpg",
+      "assets/007-BxKwetFz.jpg",
+      "assets/007-thumb-Cdv8KYmT.jpg",
+      "assets/008-1Nsn4JLk.jpg",
+      "assets/008-thumb-Cm03CQaX.jpg",
+      "assets/001-BbcdFQ-F.jpg",
+      "assets/001-thumb-BKEevw0P.jpg",
+      "assets/002-BLkLl8Md.jpg",
+      "assets/002-thumb-DYrdBDw4.jpg",
+      "assets/003-BI-wqBDa.jpg",
+      "assets/003-thumb-DzfQtEUT.jpg",
+      "assets/004-B9WiIu7J.jpg",
+      "assets/004-thumb-P7UdbBdN.jpg",
+      "assets/005-DSA38LYs.jpg",
+      "assets/005-thumb-C93bPdwC.jpg",
+      "assets/006-BFkQ7g4i.jpg",
+      "assets/006-thumb-jcHX8sEg.jpg",
+      "assets/007-sh0MEAj6.jpg",
+      "assets/007-thumb-BQadj95g.jpg",
+      "assets/008-C9lfNONs.jpg",
+      "assets/008-thumb-DX1CNU4o.jpg",
+      "assets/001-C9TQ6rvE.jpg",
+      "assets/001-thumb-NH1d89HF.jpg",
+      "assets/002-BnRe1hpZ.jpg",
+      "assets/002-thumb-ByZIPnuv.jpg",
+      "assets/003-D0YTLIRN.jpg",
+      "assets/003-thumb-CftJrDjU.jpg",
+      "assets/004-CRCryOlx.jpg",
+      "assets/004-thumb-B96n7uQz.jpg",
+      "assets/005-CVtH3rT4.jpg",
+      "assets/005-thumb-BsB5r_FK.jpg",
+      "assets/006-DE6Ang1N.jpg",
+      "assets/006-thumb-C5RPKKpj.jpg",
+      "assets/007-CQ0qdJ80.jpg",
+      "assets/007-thumb-GUocrf5A.jpg",
+      "assets/008-DBQquW-M.jpg",
+      "assets/008-thumb-C-q__7Eh.jpg",
+      "assets/001-DtZSZZ1p.jpg",
+      "assets/001-thumb-CUzGAS-b.jpg",
+      "assets/002-kThl3PHv.jpg",
+      "assets/002-thumb-BbAqA8Zh.jpg",
+      "assets/003-RDkh2YPi.jpg",
+      "assets/003-thumb-BjXlIRX5.jpg",
+      "assets/004-BTFyu2Yd.jpg",
+      "assets/004-thumb-DZro48nK.jpg",
+      "assets/005-r-CWG8TW.jpg",
+      "assets/005-thumb-CQP9FhH0.jpg",
+      "assets/006-CbHAboUN.jpg",
+      "assets/006-thumb-BIMkUD3c.jpg",
+      "assets/007-CiZMbIk7.jpg",
+      "assets/007-thumb-S4tL9bPF.jpg",
+      "assets/008-Nj7aqfbc.jpg",
+      "assets/008-thumb-D7SWlaFv.jpg",
       "assets/nir-portrait-DlDDxsYg.jpg",
       "assets/FrankRuhlLibre-he-DI6KQ-EX.woff2",
       "assets/FrankRuhlLibre-lat-gL3h_YCz.woff2",
@@ -8036,6 +8116,326 @@
   "src/photos/fb-conference/2025-banquet-hall.jpg": {
     "file": "assets/2025-banquet-hall-DXdkF5YY.jpg",
     "src": "src/photos/fb-conference/2025-banquet-hall.jpg"
+  },
+  "src/photos/fb/clsi-jnj-2018/001-thumb.jpg": {
+    "file": "assets/001-thumb-NH1d89HF.jpg",
+    "src": "src/photos/fb/clsi-jnj-2018/001-thumb.jpg"
+  },
+  "src/photos/fb/clsi-jnj-2018/001.jpg": {
+    "file": "assets/001-C9TQ6rvE.jpg",
+    "src": "src/photos/fb/clsi-jnj-2018/001.jpg"
+  },
+  "src/photos/fb/clsi-jnj-2018/002-thumb.jpg": {
+    "file": "assets/002-thumb-ByZIPnuv.jpg",
+    "src": "src/photos/fb/clsi-jnj-2018/002-thumb.jpg"
+  },
+  "src/photos/fb/clsi-jnj-2018/002.jpg": {
+    "file": "assets/002-BnRe1hpZ.jpg",
+    "src": "src/photos/fb/clsi-jnj-2018/002.jpg"
+  },
+  "src/photos/fb/clsi-jnj-2018/003-thumb.jpg": {
+    "file": "assets/003-thumb-CftJrDjU.jpg",
+    "src": "src/photos/fb/clsi-jnj-2018/003-thumb.jpg"
+  },
+  "src/photos/fb/clsi-jnj-2018/003.jpg": {
+    "file": "assets/003-D0YTLIRN.jpg",
+    "src": "src/photos/fb/clsi-jnj-2018/003.jpg"
+  },
+  "src/photos/fb/clsi-jnj-2018/004-thumb.jpg": {
+    "file": "assets/004-thumb-B96n7uQz.jpg",
+    "src": "src/photos/fb/clsi-jnj-2018/004-thumb.jpg"
+  },
+  "src/photos/fb/clsi-jnj-2018/004.jpg": {
+    "file": "assets/004-CRCryOlx.jpg",
+    "src": "src/photos/fb/clsi-jnj-2018/004.jpg"
+  },
+  "src/photos/fb/clsi-jnj-2018/005-thumb.jpg": {
+    "file": "assets/005-thumb-BsB5r_FK.jpg",
+    "src": "src/photos/fb/clsi-jnj-2018/005-thumb.jpg"
+  },
+  "src/photos/fb/clsi-jnj-2018/005.jpg": {
+    "file": "assets/005-CVtH3rT4.jpg",
+    "src": "src/photos/fb/clsi-jnj-2018/005.jpg"
+  },
+  "src/photos/fb/clsi-jnj-2018/006-thumb.jpg": {
+    "file": "assets/006-thumb-C5RPKKpj.jpg",
+    "src": "src/photos/fb/clsi-jnj-2018/006-thumb.jpg"
+  },
+  "src/photos/fb/clsi-jnj-2018/006.jpg": {
+    "file": "assets/006-DE6Ang1N.jpg",
+    "src": "src/photos/fb/clsi-jnj-2018/006.jpg"
+  },
+  "src/photos/fb/clsi-jnj-2018/007-thumb.jpg": {
+    "file": "assets/007-thumb-GUocrf5A.jpg",
+    "src": "src/photos/fb/clsi-jnj-2018/007-thumb.jpg"
+  },
+  "src/photos/fb/clsi-jnj-2018/007.jpg": {
+    "file": "assets/007-CQ0qdJ80.jpg",
+    "src": "src/photos/fb/clsi-jnj-2018/007.jpg"
+  },
+  "src/photos/fb/clsi-jnj-2018/008-thumb.jpg": {
+    "file": "assets/008-thumb-C-q__7Eh.jpg",
+    "src": "src/photos/fb/clsi-jnj-2018/008-thumb.jpg"
+  },
+  "src/photos/fb/clsi-jnj-2018/008.jpg": {
+    "file": "assets/008-DBQquW-M.jpg",
+    "src": "src/photos/fb/clsi-jnj-2018/008.jpg"
+  },
+  "src/photos/fb/jnj-2017/001-thumb.jpg": {
+    "file": "assets/001-thumb-CUzGAS-b.jpg",
+    "src": "src/photos/fb/jnj-2017/001-thumb.jpg"
+  },
+  "src/photos/fb/jnj-2017/001.jpg": {
+    "file": "assets/001-DtZSZZ1p.jpg",
+    "src": "src/photos/fb/jnj-2017/001.jpg"
+  },
+  "src/photos/fb/jnj-2017/002-thumb.jpg": {
+    "file": "assets/002-thumb-BbAqA8Zh.jpg",
+    "src": "src/photos/fb/jnj-2017/002-thumb.jpg"
+  },
+  "src/photos/fb/jnj-2017/002.jpg": {
+    "file": "assets/002-kThl3PHv.jpg",
+    "src": "src/photos/fb/jnj-2017/002.jpg"
+  },
+  "src/photos/fb/jnj-2017/003-thumb.jpg": {
+    "file": "assets/003-thumb-BjXlIRX5.jpg",
+    "src": "src/photos/fb/jnj-2017/003-thumb.jpg"
+  },
+  "src/photos/fb/jnj-2017/003.jpg": {
+    "file": "assets/003-RDkh2YPi.jpg",
+    "src": "src/photos/fb/jnj-2017/003.jpg"
+  },
+  "src/photos/fb/jnj-2017/004-thumb.jpg": {
+    "file": "assets/004-thumb-DZro48nK.jpg",
+    "src": "src/photos/fb/jnj-2017/004-thumb.jpg"
+  },
+  "src/photos/fb/jnj-2017/004.jpg": {
+    "file": "assets/004-BTFyu2Yd.jpg",
+    "src": "src/photos/fb/jnj-2017/004.jpg"
+  },
+  "src/photos/fb/jnj-2017/005-thumb.jpg": {
+    "file": "assets/005-thumb-CQP9FhH0.jpg",
+    "src": "src/photos/fb/jnj-2017/005-thumb.jpg"
+  },
+  "src/photos/fb/jnj-2017/005.jpg": {
+    "file": "assets/005-r-CWG8TW.jpg",
+    "src": "src/photos/fb/jnj-2017/005.jpg"
+  },
+  "src/photos/fb/jnj-2017/006-thumb.jpg": {
+    "file": "assets/006-thumb-BIMkUD3c.jpg",
+    "src": "src/photos/fb/jnj-2017/006-thumb.jpg"
+  },
+  "src/photos/fb/jnj-2017/006.jpg": {
+    "file": "assets/006-CbHAboUN.jpg",
+    "src": "src/photos/fb/jnj-2017/006.jpg"
+  },
+  "src/photos/fb/jnj-2017/007-thumb.jpg": {
+    "file": "assets/007-thumb-S4tL9bPF.jpg",
+    "src": "src/photos/fb/jnj-2017/007-thumb.jpg"
+  },
+  "src/photos/fb/jnj-2017/007.jpg": {
+    "file": "assets/007-CiZMbIk7.jpg",
+    "src": "src/photos/fb/jnj-2017/007.jpg"
+  },
+  "src/photos/fb/jnj-2017/008-thumb.jpg": {
+    "file": "assets/008-thumb-D7SWlaFv.jpg",
+    "src": "src/photos/fb/jnj-2017/008-thumb.jpg"
+  },
+  "src/photos/fb/jnj-2017/008.jpg": {
+    "file": "assets/008-Nj7aqfbc.jpg",
+    "src": "src/photos/fb/jnj-2017/008.jpg"
+  },
+  "src/photos/fb/jnj-2019/001-thumb.jpg": {
+    "file": "assets/001-thumb-BKEevw0P.jpg",
+    "src": "src/photos/fb/jnj-2019/001-thumb.jpg"
+  },
+  "src/photos/fb/jnj-2019/001.jpg": {
+    "file": "assets/001-BbcdFQ-F.jpg",
+    "src": "src/photos/fb/jnj-2019/001.jpg"
+  },
+  "src/photos/fb/jnj-2019/002-thumb.jpg": {
+    "file": "assets/002-thumb-DYrdBDw4.jpg",
+    "src": "src/photos/fb/jnj-2019/002-thumb.jpg"
+  },
+  "src/photos/fb/jnj-2019/002.jpg": {
+    "file": "assets/002-BLkLl8Md.jpg",
+    "src": "src/photos/fb/jnj-2019/002.jpg"
+  },
+  "src/photos/fb/jnj-2019/003-thumb.jpg": {
+    "file": "assets/003-thumb-DzfQtEUT.jpg",
+    "src": "src/photos/fb/jnj-2019/003-thumb.jpg"
+  },
+  "src/photos/fb/jnj-2019/003.jpg": {
+    "file": "assets/003-BI-wqBDa.jpg",
+    "src": "src/photos/fb/jnj-2019/003.jpg"
+  },
+  "src/photos/fb/jnj-2019/004-thumb.jpg": {
+    "file": "assets/004-thumb-P7UdbBdN.jpg",
+    "src": "src/photos/fb/jnj-2019/004-thumb.jpg"
+  },
+  "src/photos/fb/jnj-2019/004.jpg": {
+    "file": "assets/004-B9WiIu7J.jpg",
+    "src": "src/photos/fb/jnj-2019/004.jpg"
+  },
+  "src/photos/fb/jnj-2019/005-thumb.jpg": {
+    "file": "assets/005-thumb-C93bPdwC.jpg",
+    "src": "src/photos/fb/jnj-2019/005-thumb.jpg"
+  },
+  "src/photos/fb/jnj-2019/005.jpg": {
+    "file": "assets/005-DSA38LYs.jpg",
+    "src": "src/photos/fb/jnj-2019/005.jpg"
+  },
+  "src/photos/fb/jnj-2019/006-thumb.jpg": {
+    "file": "assets/006-thumb-jcHX8sEg.jpg",
+    "src": "src/photos/fb/jnj-2019/006-thumb.jpg"
+  },
+  "src/photos/fb/jnj-2019/006.jpg": {
+    "file": "assets/006-BFkQ7g4i.jpg",
+    "src": "src/photos/fb/jnj-2019/006.jpg"
+  },
+  "src/photos/fb/jnj-2019/007-thumb.jpg": {
+    "file": "assets/007-thumb-BQadj95g.jpg",
+    "src": "src/photos/fb/jnj-2019/007-thumb.jpg"
+  },
+  "src/photos/fb/jnj-2019/007.jpg": {
+    "file": "assets/007-sh0MEAj6.jpg",
+    "src": "src/photos/fb/jnj-2019/007.jpg"
+  },
+  "src/photos/fb/jnj-2019/008-thumb.jpg": {
+    "file": "assets/008-thumb-DX1CNU4o.jpg",
+    "src": "src/photos/fb/jnj-2019/008-thumb.jpg"
+  },
+  "src/photos/fb/jnj-2019/008.jpg": {
+    "file": "assets/008-C9lfNONs.jpg",
+    "src": "src/photos/fb/jnj-2019/008.jpg"
+  },
+  "src/photos/fb/jnj-2022/001-thumb.jpg": {
+    "file": "assets/001-thumb-mBi3WmS2.jpg",
+    "src": "src/photos/fb/jnj-2022/001-thumb.jpg"
+  },
+  "src/photos/fb/jnj-2022/001.jpg": {
+    "file": "assets/001-DXWeEBs7.jpg",
+    "src": "src/photos/fb/jnj-2022/001.jpg"
+  },
+  "src/photos/fb/jnj-2022/002-thumb.jpg": {
+    "file": "assets/002-thumb-C6w3asY6.jpg",
+    "src": "src/photos/fb/jnj-2022/002-thumb.jpg"
+  },
+  "src/photos/fb/jnj-2022/002.jpg": {
+    "file": "assets/002-D_6htI3I.jpg",
+    "src": "src/photos/fb/jnj-2022/002.jpg"
+  },
+  "src/photos/fb/jnj-2022/003-thumb.jpg": {
+    "file": "assets/003-thumb-Bte9Ri4j.jpg",
+    "src": "src/photos/fb/jnj-2022/003-thumb.jpg"
+  },
+  "src/photos/fb/jnj-2022/003.jpg": {
+    "file": "assets/003-D6EQVJ-z.jpg",
+    "src": "src/photos/fb/jnj-2022/003.jpg"
+  },
+  "src/photos/fb/jnj-2022/004-thumb.jpg": {
+    "file": "assets/004-thumb-QMvl-Eg5.jpg",
+    "src": "src/photos/fb/jnj-2022/004-thumb.jpg"
+  },
+  "src/photos/fb/jnj-2022/004.jpg": {
+    "file": "assets/004-Cjd33n57.jpg",
+    "src": "src/photos/fb/jnj-2022/004.jpg"
+  },
+  "src/photos/fb/jnj-2022/005-thumb.jpg": {
+    "file": "assets/005-thumb-CjbKSORD.jpg",
+    "src": "src/photos/fb/jnj-2022/005-thumb.jpg"
+  },
+  "src/photos/fb/jnj-2022/005.jpg": {
+    "file": "assets/005-BYXPrdmk.jpg",
+    "src": "src/photos/fb/jnj-2022/005.jpg"
+  },
+  "src/photos/fb/jnj-2022/006-thumb.jpg": {
+    "file": "assets/006-thumb-C0GO9pcB.jpg",
+    "src": "src/photos/fb/jnj-2022/006-thumb.jpg"
+  },
+  "src/photos/fb/jnj-2022/006.jpg": {
+    "file": "assets/006-CDaHBUR-.jpg",
+    "src": "src/photos/fb/jnj-2022/006.jpg"
+  },
+  "src/photos/fb/jnj-2022/007-thumb.jpg": {
+    "file": "assets/007-thumb-Cdv8KYmT.jpg",
+    "src": "src/photos/fb/jnj-2022/007-thumb.jpg"
+  },
+  "src/photos/fb/jnj-2022/007.jpg": {
+    "file": "assets/007-BxKwetFz.jpg",
+    "src": "src/photos/fb/jnj-2022/007.jpg"
+  },
+  "src/photos/fb/jnj-2022/008-thumb.jpg": {
+    "file": "assets/008-thumb-Cm03CQaX.jpg",
+    "src": "src/photos/fb/jnj-2022/008-thumb.jpg"
+  },
+  "src/photos/fb/jnj-2022/008.jpg": {
+    "file": "assets/008-1Nsn4JLk.jpg",
+    "src": "src/photos/fb/jnj-2022/008.jpg"
+  },
+  "src/photos/fb/jnj-2025/001-thumb.jpg": {
+    "file": "assets/001-thumb-CG1JtL30.jpg",
+    "src": "src/photos/fb/jnj-2025/001-thumb.jpg"
+  },
+  "src/photos/fb/jnj-2025/001.jpg": {
+    "file": "assets/001-DUQFp-_s.jpg",
+    "src": "src/photos/fb/jnj-2025/001.jpg"
+  },
+  "src/photos/fb/jnj-2025/002-thumb.jpg": {
+    "file": "assets/002-thumb-BChTdHoO.jpg",
+    "src": "src/photos/fb/jnj-2025/002-thumb.jpg"
+  },
+  "src/photos/fb/jnj-2025/002.jpg": {
+    "file": "assets/002-CSLoO7Fo.jpg",
+    "src": "src/photos/fb/jnj-2025/002.jpg"
+  },
+  "src/photos/fb/jnj-2025/003-thumb.jpg": {
+    "file": "assets/003-thumb-CpzAsyIm.jpg",
+    "src": "src/photos/fb/jnj-2025/003-thumb.jpg"
+  },
+  "src/photos/fb/jnj-2025/003.jpg": {
+    "file": "assets/003-BGdzyWAX.jpg",
+    "src": "src/photos/fb/jnj-2025/003.jpg"
+  },
+  "src/photos/fb/jnj-2025/004-thumb.jpg": {
+    "file": "assets/004-thumb-C_2MnUXg.jpg",
+    "src": "src/photos/fb/jnj-2025/004-thumb.jpg"
+  },
+  "src/photos/fb/jnj-2025/004.jpg": {
+    "file": "assets/004-DTycNWUF.jpg",
+    "src": "src/photos/fb/jnj-2025/004.jpg"
+  },
+  "src/photos/fb/jnj-2025/005-thumb.jpg": {
+    "file": "assets/005-thumb-BMTr0te4.jpg",
+    "src": "src/photos/fb/jnj-2025/005-thumb.jpg"
+  },
+  "src/photos/fb/jnj-2025/005.jpg": {
+    "file": "assets/005-CbVyD1qT.jpg",
+    "src": "src/photos/fb/jnj-2025/005.jpg"
+  },
+  "src/photos/fb/jnj-2025/006-thumb.jpg": {
+    "file": "assets/006-thumb-DV5hbqaO.jpg",
+    "src": "src/photos/fb/jnj-2025/006-thumb.jpg"
+  },
+  "src/photos/fb/jnj-2025/006.jpg": {
+    "file": "assets/006-CgZPdvIz.jpg",
+    "src": "src/photos/fb/jnj-2025/006.jpg"
+  },
+  "src/photos/fb/jnj-2025/007-thumb.jpg": {
+    "file": "assets/007-thumb-BeDpwAJb.jpg",
+    "src": "src/photos/fb/jnj-2025/007-thumb.jpg"
+  },
+  "src/photos/fb/jnj-2025/007.jpg": {
+    "file": "assets/007-CLy4cKdA.jpg",
+    "src": "src/photos/fb/jnj-2025/007.jpg"
+  },
+  "src/photos/fb/jnj-2025/008-thumb.jpg": {
+    "file": "assets/008-thumb-BBTLSLPL.jpg",
+    "src": "src/photos/fb/jnj-2025/008-thumb.jpg"
+  },
+  "src/photos/fb/jnj-2025/008.jpg": {
+    "file": "assets/008-ZEKvKTCA.jpg",
+    "src": "src/photos/fb/jnj-2025/008.jpg"
   },
   "src/photos/issues/eye-2016-heading.jpg": {
     "file": "assets/eye-2016-heading-BlK4SMUw.jpg",
