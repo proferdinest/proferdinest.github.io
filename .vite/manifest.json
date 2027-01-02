@@ -1,6 +1,6 @@
 {
   "index.html": {
-    "file": "assets/index-Y3lPkU41.js",
+    "file": "assets/index-zimScuKW.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
@@ -167,6 +167,11 @@
       "assets/2007-tearscope-CczsVnot.jpg",
       "assets/2016-registration-notice-l3kAEpbc.jpg",
       "assets/2013_12_2013-dr-nir-erdinest-2-mobile-CB3DAzbr.jpg",
+      "assets/2021-invitation-poster-DCgZnTQb.jpg",
+      "assets/2021-studio-green-screen-DdgSq6X9.jpg",
+      "assets/2021-virtual-set-Creks8ay.jpg",
+      "assets/2021-moderator-program-slide-DLlfDOOJ.jpg",
+      "assets/2021-four-venues-_BAP5NEb.jpg",
       "assets/2014_03_dr-nir-erdinest-contact-lenses-eurolens-1-poDe7Oz5.jpg",
       "assets/2014_03_dr-nir-erdinest-contact-lenses-eurolens-2-D_7fVK3X.jpg",
       "assets/2014_03_dr-nir-erdinest-contact-lenses-eurolens-3-DNeO7e5f.jpg",
@@ -11662,6 +11667,26 @@
   "src/photos/conf2026/poster-2026.jpg": {
     "file": "assets/poster-2026-DnXa9uL-.jpg",
     "src": "src/photos/conf2026/poster-2026.jpg"
+  },
+  "src/photos/events2021/2021-four-venues.jpg": {
+    "file": "assets/2021-four-venues-_BAP5NEb.jpg",
+    "src": "src/photos/events2021/2021-four-venues.jpg"
+  },
+  "src/photos/events2021/2021-invitation-poster.jpg": {
+    "file": "assets/2021-invitation-poster-DCgZnTQb.jpg",
+    "src": "src/photos/events2021/2021-invitation-poster.jpg"
+  },
+  "src/photos/events2021/2021-moderator-program-slide.jpg": {
+    "file": "assets/2021-moderator-program-slide-DLlfDOOJ.jpg",
+    "src": "src/photos/events2021/2021-moderator-program-slide.jpg"
+  },
+  "src/photos/events2021/2021-studio-green-screen.jpg": {
+    "file": "assets/2021-studio-green-screen-DdgSq6X9.jpg",
+    "src": "src/photos/events2021/2021-studio-green-screen.jpg"
+  },
+  "src/photos/events2021/2021-virtual-set.jpg": {
+    "file": "assets/2021-virtual-set-Creks8ay.jpg",
+    "src": "src/photos/events2021/2021-virtual-set.jpg"
   },
   "src/photos/fb-conference/2016-coffee-break.jpg": {
     "file": "assets/2016-coffee-break-Qu6XapyU.jpg",
